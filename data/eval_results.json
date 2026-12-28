@@ -1,0 +1,2184 @@
+{
+  "config": {
+    "llm_model": "llama3.1:8b",
+    "top_k": 5,
+    "num_chunks": 423,
+    "num_questions": 20
+  },
+  "retrieval": {
+    "summary": {
+      "total": {
+        "bm25": {
+          "count": 15,
+          "recall_at_5": 0.7333,
+          "hit_at_5": 0.8667,
+          "doc_hit_at_5": 0.9333
+        },
+        "semantic": {
+          "count": 15,
+          "recall_at_5": 0.6,
+          "hit_at_5": 0.7333,
+          "doc_hit_at_5": 0.8667
+        },
+        "hybrid": {
+          "count": 15,
+          "recall_at_5": 0.7333,
+          "hit_at_5": 0.8667,
+          "doc_hit_at_5": 0.9333
+        }
+      },
+      "lexical": {
+        "bm25": {
+          "count": 7,
+          "recall_at_5": 1.0,
+          "hit_at_5": 1.0,
+          "doc_hit_at_5": 1.0
+        },
+        "semantic": {
+          "count": 7,
+          "recall_at_5": 0.6429,
+          "hit_at_5": 0.7143,
+          "doc_hit_at_5": 0.7143
+        },
+        "hybrid": {
+          "count": 7,
+          "recall_at_5": 1.0,
+          "hit_at_5": 1.0,
+          "doc_hit_at_5": 1.0
+        }
+      },
+      "semantic": {
+        "bm25": {
+          "count": 8,
+          "recall_at_5": 0.5,
+          "hit_at_5": 0.75,
+          "doc_hit_at_5": 0.875
+        },
+        "semantic": {
+          "count": 8,
+          "recall_at_5": 0.5625,
+          "hit_at_5": 0.75,
+          "doc_hit_at_5": 1.0
+        },
+        "hybrid": {
+          "count": 8,
+          "recall_at_5": 0.5,
+          "hit_at_5": 0.75,
+          "doc_hit_at_5": 0.875
+        }
+      }
+    },
+    "per_question": [
+      {
+        "id": "Q01",
+        "query_type": "lexical",
+        "expected_doc": "win_event_4625_failed_logon.md",
+        "expected_chunk_ids": [
+          "win_event_4625_failed_logon__019"
+        ],
+        "question": "What does Windows Event ID 4625 indicate, and what Process Name monitoring recommendations are given for it?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4625_failed_logon__019",
+              "win_event_4625_failed_logon__001",
+              "win_event_4720_user_created__022",
+              "win_event_4625_failed_logon__018",
+              "win_event_4625_failed_logon__021"
+            ],
+            "top_docs": [
+              "win_event_4625_failed_logon.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4720_user_created.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4625_failed_logon.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 0,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__021",
+              "win_event_4688_process_creation__015",
+              "win_event_4688_process_creation__014",
+              "win_event_4688_process_creation__016",
+              "win_event_4688_process_creation__010"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4625_failed_logon__019",
+              "win_event_4688_process_creation__015",
+              "win_event_4625_failed_logon__001",
+              "win_event_4688_process_creation__001",
+              "win_event_4688_process_creation__016"
+            ],
+            "top_docs": [
+              "win_event_4625_failed_logon.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q02",
+        "query_type": "lexical",
+        "expected_doc": "win_event_4688_process_creation.md",
+        "expected_chunk_ids": [
+          "win_event_4688_process_creation__015"
+        ],
+        "question": "In Windows Event ID 4688, what is the default state of the Process Command Line field and which Group Policy setting must be enabled to capture it?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__015",
+              "win_event_4688_process_creation__003",
+              "win_event_4688_process_creation__016",
+              "playbook_password_spray__017",
+              "playbook_token_theft__009"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "playbook_password_spray.md",
+              "playbook_token_theft.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__015",
+              "win_event_4688_process_creation__014",
+              "win_event_4688_process_creation__003",
+              "win_event_4688_process_creation__023",
+              "win_event_4688_process_creation__016"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__015",
+              "win_event_4688_process_creation__003",
+              "win_event_4688_process_creation__016",
+              "win_event_4688_process_creation__014",
+              "win_event_4672_special_privileges__005"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q03",
+        "query_type": "lexical",
+        "expected_doc": "win_event_4720_user_created.md",
+        "expected_chunk_ids": [
+          "win_event_4720_user_created__022"
+        ],
+        "question": "In Windows Event ID 4720 security monitoring recommendations, why should analysts track events where SAM Account Name or User Principal Name is empty or '-'?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4720_user_created__022",
+              "win_event_4720_user_created__021",
+              "win_event_1102_audit_log_cleared__005",
+              "win_event_4625_failed_logon__019",
+              "win_event_4672_special_privileges__017"
+            ],
+            "top_docs": [
+              "win_event_4720_user_created.md",
+              "win_event_4720_user_created.md",
+              "win_event_1102_audit_log_cleared.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 0,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__007",
+              "win_event_4688_process_creation__016",
+              "win_event_4688_process_creation__004",
+              "win_event_4688_process_creation__008",
+              "win_event_4672_special_privileges__006"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4688_process_creation__016",
+              "win_event_4720_user_created__021",
+              "win_event_4720_user_created__022",
+              "win_event_1102_audit_log_cleared__004",
+              "win_event_4688_process_creation__021"
+            ],
+            "top_docs": [
+              "win_event_4688_process_creation.md",
+              "win_event_4720_user_created.md",
+              "win_event_4720_user_created.md",
+              "win_event_1102_audit_log_cleared.md",
+              "win_event_4688_process_creation.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q04",
+        "query_type": "lexical",
+        "expected_doc": "win_event_4672_special_privileges.md",
+        "expected_chunk_ids": [
+          "win_event_4672_special_privileges__011"
+        ],
+        "question": "In Windows Event ID 4672, what does SeDebugPrivilege allow and who should be granted this user right?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4672_special_privileges__011",
+              "win_event_4672_special_privileges__017",
+              "win_event_4720_user_created__026",
+              "win_event_4625_failed_logon__022",
+              "win_event_4672_special_privileges__016"
+            ],
+            "top_docs": [
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4720_user_created.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4672_special_privileges__011",
+              "win_event_4672_special_privileges__001",
+              "win_event_4688_process_creation__007",
+              "win_event_4672_special_privileges__012",
+              "win_event_4672_special_privileges__005"
+            ],
+            "top_docs": [
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4688_process_creation.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_4672_special_privileges__011",
+              "win_event_4672_special_privileges__016",
+              "win_event_4672_special_privileges__017",
+              "win_event_4672_special_privileges__015",
+              "win_event_4720_user_created__004"
+            ],
+            "top_docs": [
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4672_special_privileges.md",
+              "win_event_4720_user_created.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q05",
+        "query_type": "lexical",
+        "expected_doc": "mitre_T1003_001_lsass.md",
+        "expected_chunk_ids": [
+          "mitre_T1003_001_lsass__022"
+        ],
+        "question": "How does MITRE ATT&CK analytic DET0363 / AN1030 detect LSASS memory credential dumping (T1003.001)?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1003_001_lsass__022",
+              "mitre_T1003_001_lsass__000",
+              "mitre_T1003_001_lsass__013",
+              "mitre_T1003_001_lsass__020",
+              "mitre_T1003_001_lsass__009"
+            ],
+            "top_docs": [
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1003_001_lsass__000",
+              "mitre_T1003_001_lsass__022",
+              "mitre_T1003_001_lsass__018",
+              "mitre_T1003_001_lsass__001",
+              "mitre_T1003_001_lsass__013"
+            ],
+            "top_docs": [
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1003_001_lsass__022",
+              "mitre_T1003_001_lsass__000",
+              "mitre_T1003_001_lsass__013",
+              "mitre_T1003_001_lsass__009",
+              "mitre_T1003_001_lsass__008"
+            ],
+            "top_docs": [
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md",
+              "mitre_T1003_001_lsass.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q06",
+        "query_type": "lexical",
+        "expected_doc": "mitre_T1059_001_powershell.md",
+        "expected_chunk_ids": [
+          "mitre_T1059_001_powershell__050",
+          "mitre_T1059_001_powershell__051"
+        ],
+        "question": "What mitigations (M1038 and M1026) and detection analytic (DET0455) are listed for PowerShell abuse (T1059.001)?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1059_001_powershell__051",
+              "mitre_T1078_valid_accounts__022",
+              "mitre_T1059_001_powershell__050",
+              "mitre_T1566_001_phishing__039",
+              "mitre_T1003_001_lsass__022"
+            ],
+            "top_docs": [
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1003_001_lsass.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1059_001_powershell__051",
+              "mitre_T1059_001_powershell__049",
+              "mitre_T1059_001_powershell__002",
+              "mitre_T1059_001_powershell__017",
+              "mitre_T1059_001_powershell__009"
+            ],
+            "top_docs": [
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1059_001_powershell.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1059_001_powershell__051",
+              "mitre_T1078_valid_accounts__022",
+              "mitre_T1059_001_powershell__049",
+              "mitre_T1566_001_phishing__039",
+              "mitre_T1059_001_powershell__050"
+            ],
+            "top_docs": [
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1059_001_powershell.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1059_001_powershell.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q07",
+        "query_type": "lexical",
+        "expected_doc": "mitre_T1110_brute_force.md",
+        "expected_chunk_ids": [
+          "mitre_T1110_brute_force__008",
+          "mitre_T1110_brute_force__009"
+        ],
+        "question": "What mitigations (M1032, M1027, M1018) and detection strategy (DET0463) does MITRE ATT&CK recommend for Brute Force (T1110)?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1110_brute_force__008",
+              "mitre_T1110_brute_force__009",
+              "mitre_T1110_brute_force__005",
+              "mitre_T1110_brute_force__004",
+              "mitre_T1110_brute_force__006"
+            ],
+            "top_docs": [
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1566_001_phishing__036",
+              "mitre_T1110_brute_force__008",
+              "mitre_T1110_brute_force__009",
+              "mitre_T1078_valid_accounts__022",
+              "playbook_password_spray__021"
+            ],
+            "top_docs": [
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_password_spray.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1110_brute_force__008",
+              "mitre_T1110_brute_force__009",
+              "mitre_T1110_brute_force__004",
+              "mitre_T1110_brute_force__007",
+              "mitre_T1110_brute_force__002"
+            ],
+            "top_docs": [
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1110_brute_force.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q08",
+        "query_type": "semantic",
+        "expected_doc": "win_event_1102_audit_log_cleared.md",
+        "expected_chunk_ids": [
+          "win_event_1102_audit_log_cleared__004",
+          "win_event_1102_audit_log_cleared__005"
+        ],
+        "question": "If someone wipes the Windows Security event log to hide their tracks, which fields help identify who performed the action and how should analysts treat this alert?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_1102_audit_log_cleared__005",
+              "playbook_app_consent__031",
+              "win_event_4688_process_creation__018",
+              "playbook_token_theft__000",
+              "win_event_4720_user_created__022"
+            ],
+            "top_docs": [
+              "win_event_1102_audit_log_cleared.md",
+              "playbook_app_consent.md",
+              "win_event_4688_process_creation.md",
+              "playbook_token_theft.md",
+              "win_event_4720_user_created.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_1102_audit_log_cleared__001",
+              "win_event_4625_failed_logon__001",
+              "win_event_4720_user_created__001",
+              "win_event_1102_audit_log_cleared__005",
+              "win_event_4672_special_privileges__003"
+            ],
+            "top_docs": [
+              "win_event_1102_audit_log_cleared.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4720_user_created.md",
+              "win_event_1102_audit_log_cleared.md",
+              "win_event_4672_special_privileges.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "win_event_1102_audit_log_cleared__005",
+              "win_event_1102_audit_log_cleared__001",
+              "playbook_app_consent__031",
+              "win_event_4625_failed_logon__001",
+              "win_event_4688_process_creation__018"
+            ],
+            "top_docs": [
+              "win_event_1102_audit_log_cleared.md",
+              "win_event_1102_audit_log_cleared.md",
+              "playbook_app_consent.md",
+              "win_event_4625_failed_logon.md",
+              "win_event_4688_process_creation.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q09",
+        "query_type": "semantic",
+        "expected_doc": "mitre_T1566_001_phishing.md",
+        "expected_chunk_ids": [
+          "mitre_T1566_001_phishing__037",
+          "mitre_T1566_001_phishing__039"
+        ],
+        "question": "How can defenders block malicious email attachments at the gateway and detect when an Office document opened from email triggers suspicious execution?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1566_001_phishing__036",
+              "mitre_T1566_001_phishing__039",
+              "mitre_T1566_001_phishing__001",
+              "playbook_token_theft__014",
+              "mitre_T1566_001_phishing__003"
+            ],
+            "top_docs": [
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "playbook_token_theft.md",
+              "mitre_T1566_001_phishing.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1566_001_phishing__001",
+              "mitre_T1566_001_phishing__014",
+              "mitre_T1566_001_phishing__003",
+              "mitre_T1566_001_phishing__037",
+              "mitre_T1566_001_phishing__004"
+            ],
+            "top_docs": [
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1566_001_phishing__001",
+              "mitre_T1566_001_phishing__003",
+              "mitre_T1566_001_phishing__037",
+              "mitre_T1566_001_phishing__036",
+              "mitre_T1566_001_phishing__007"
+            ],
+            "top_docs": [
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md",
+              "mitre_T1566_001_phishing.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q10",
+        "query_type": "semantic",
+        "expected_doc": "mitre_T1078_valid_accounts.md",
+        "expected_chunk_ids": [
+          "mitre_T1078_valid_accounts__019",
+          "mitre_T1078_valid_accounts__023"
+        ],
+        "question": "When adversaries log in using stolen legitimate user credentials instead of deploying malware, how can organizations reduce the risk and spot abuse in identity provider logs?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1078_valid_accounts__000",
+              "mitre_T1078_valid_accounts__001",
+              "playbook_compromised_app__012",
+              "playbook_token_theft__031",
+              "playbook_compromised_app__011"
+            ],
+            "top_docs": [
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_compromised_app.md",
+              "playbook_token_theft.md",
+              "playbook_compromised_app.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1078_valid_accounts__000",
+              "playbook_compromised_app__009",
+              "mitre_T1110_brute_force__001",
+              "mitre_T1078_valid_accounts__001",
+              "playbook_compromised_app__017"
+            ],
+            "top_docs": [
+              "mitre_T1078_valid_accounts.md",
+              "playbook_compromised_app.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_compromised_app.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "mitre_T1078_valid_accounts__000",
+              "mitre_T1078_valid_accounts__001",
+              "playbook_compromised_app__012",
+              "playbook_token_theft__001",
+              "mitre_T1078_valid_accounts__007"
+            ],
+            "top_docs": [
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_compromised_app.md",
+              "playbook_token_theft.md",
+              "mitre_T1078_valid_accounts.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q11",
+        "query_type": "semantic",
+        "expected_doc": "playbook_phishing.md",
+        "expected_chunk_ids": [
+          "playbook_phishing__006"
+        ],
+        "question": "What are the five high-level workflow stages for investigating a suspected phishing email incident from identification through containment?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_phishing__006",
+              "playbook_phishing__005",
+              "playbook_phishing__007",
+              "playbook_compromised_app__001",
+              "playbook_password_spray__001"
+            ],
+            "top_docs": [
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_compromised_app.md",
+              "playbook_password_spray.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_phishing__006",
+              "playbook_phishing__007",
+              "playbook_phishing__005",
+              "playbook_phishing__001",
+              "playbook_phishing__010"
+            ],
+            "top_docs": [
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_phishing__006",
+              "playbook_phishing__005",
+              "playbook_phishing__007",
+              "playbook_phishing__001",
+              "playbook_compromised_app__001"
+            ],
+            "top_docs": [
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_phishing.md",
+              "playbook_compromised_app.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q12",
+        "query_type": "semantic",
+        "expected_doc": "playbook_password_spray.md",
+        "expected_chunk_ids": [
+          "playbook_password_spray__036",
+          "playbook_password_spray__037"
+        ],
+        "question": "After discovering an attacker trying common passwords across many corporate accounts, what containment and recovery controls should a SOC team implement?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 0,
+            "top_chunk_ids": [
+              "playbook_token_theft__028",
+              "playbook_token_theft__023",
+              "mitre_T1078_valid_accounts__019",
+              "mitre_T1078_valid_accounts__002",
+              "playbook_phishing__010"
+            ],
+            "top_docs": [
+              "playbook_token_theft.md",
+              "playbook_token_theft.md",
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_phishing.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_token_theft__028",
+              "playbook_token_theft__025",
+              "mitre_T1110_brute_force__009",
+              "mitre_T1078_valid_accounts__020",
+              "playbook_password_spray__014"
+            ],
+            "top_docs": [
+              "playbook_token_theft.md",
+              "playbook_token_theft.md",
+              "mitre_T1110_brute_force.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_password_spray.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.0,
+            "hit_at_5": 0,
+            "doc_hit_at_5": 0,
+            "top_chunk_ids": [
+              "playbook_token_theft__028",
+              "playbook_token_theft__025",
+              "playbook_phishing__010",
+              "mitre_T1078_valid_accounts__002",
+              "mitre_T1078_valid_accounts__001"
+            ],
+            "top_docs": [
+              "playbook_token_theft.md",
+              "playbook_token_theft.md",
+              "playbook_phishing.md",
+              "mitre_T1078_valid_accounts.md",
+              "mitre_T1078_valid_accounts.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q13",
+        "query_type": "semantic",
+        "expected_doc": "playbook_token_theft.md",
+        "expected_chunk_ids": [
+          "playbook_token_theft__026",
+          "playbook_token_theft__027"
+        ],
+        "question": "An attacker hijacked a user's active cloud session to bypass multi-factor authentication; what are the main containment actions to stop the intrusion?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_password_spray__015",
+              "playbook_password_spray__033",
+              "playbook_token_theft__024",
+              "playbook_token_theft__026",
+              "mitre_T1078_valid_accounts__019"
+            ],
+            "top_docs": [
+              "playbook_password_spray.md",
+              "playbook_password_spray.md",
+              "playbook_token_theft.md",
+              "playbook_token_theft.md",
+              "mitre_T1078_valid_accounts.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_password_spray__033",
+              "mitre_T1078_valid_accounts__019",
+              "playbook_token_theft__026",
+              "mitre_T1110_brute_force__009",
+              "playbook_token_theft__027"
+            ],
+            "top_docs": [
+              "playbook_password_spray.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_token_theft.md",
+              "mitre_T1110_brute_force.md",
+              "playbook_token_theft.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_password_spray__033",
+              "mitre_T1078_valid_accounts__019",
+              "playbook_token_theft__026",
+              "playbook_password_spray__035",
+              "playbook_password_spray__030"
+            ],
+            "top_docs": [
+              "playbook_password_spray.md",
+              "mitre_T1078_valid_accounts.md",
+              "playbook_token_theft.md",
+              "playbook_password_spray.md",
+              "playbook_password_spray.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q14",
+        "query_type": "semantic",
+        "expected_doc": "playbook_app_consent.md",
+        "expected_chunk_ids": [
+          "playbook_app_consent__036",
+          "playbook_app_consent__037"
+        ],
+        "question": "If a user was tricked into granting a rogue third-party cloud app unauthorized OAuth permissions, should the SOC delete or disable the application first, and why?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_app_consent__036",
+              "playbook_app_consent__037",
+              "playbook_compromised_app__014",
+              "playbook_app_consent__010",
+              "playbook_app_consent__038"
+            ],
+            "top_docs": [
+              "playbook_app_consent.md",
+              "playbook_app_consent.md",
+              "playbook_compromised_app.md",
+              "playbook_app_consent.md",
+              "playbook_app_consent.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_app_consent__036",
+              "playbook_compromised_app__025",
+              "playbook_app_consent__028",
+              "playbook_compromised_app__014",
+              "playbook_app_consent__037"
+            ],
+            "top_docs": [
+              "playbook_app_consent.md",
+              "playbook_compromised_app.md",
+              "playbook_app_consent.md",
+              "playbook_compromised_app.md",
+              "playbook_app_consent.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 1.0,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_app_consent__036",
+              "playbook_app_consent__037",
+              "playbook_compromised_app__014",
+              "playbook_app_consent__028",
+              "playbook_compromised_app__012"
+            ],
+            "top_docs": [
+              "playbook_app_consent.md",
+              "playbook_app_consent.md",
+              "playbook_compromised_app.md",
+              "playbook_app_consent.md",
+              "playbook_compromised_app.md"
+            ]
+          }
+        }
+      },
+      {
+        "id": "Q15",
+        "query_type": "semantic",
+        "expected_doc": "playbook_compromised_app.md",
+        "expected_chunk_ids": [
+          "playbook_compromised_app__030",
+          "playbook_compromised_app__032"
+        ],
+        "question": "How should an incident responder clean up stolen credentials and exposed Key Vault secrets for a compromised cloud service principal, and how can they monitor if a disabled or soft-deleted app is re-enabled?",
+        "metrics": {
+          "bm25": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_compromised_app__030",
+              "playbook_compromised_app__011",
+              "playbook_token_theft__004",
+              "win_event_4625_failed_logon__023",
+              "playbook_app_consent__045"
+            ],
+            "top_docs": [
+              "playbook_compromised_app.md",
+              "playbook_compromised_app.md",
+              "playbook_token_theft.md",
+              "win_event_4625_failed_logon.md",
+              "playbook_app_consent.md"
+            ]
+          },
+          "semantic": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_compromised_app__030",
+              "playbook_password_spray__034",
+              "playbook_compromised_app__026",
+              "playbook_token_theft__020",
+              "playbook_compromised_app__025"
+            ],
+            "top_docs": [
+              "playbook_compromised_app.md",
+              "playbook_password_spray.md",
+              "playbook_compromised_app.md",
+              "playbook_token_theft.md",
+              "playbook_compromised_app.md"
+            ]
+          },
+          "hybrid": {
+            "recall_at_5": 0.5,
+            "hit_at_5": 1,
+            "doc_hit_at_5": 1,
+            "top_chunk_ids": [
+              "playbook_compromised_app__030",
+              "playbook_compromised_app__011",
+              "playbook_compromised_app__010",
+              "playbook_compromised_app__026",
+              "playbook_compromised_app__031"
+            ],
+            "top_docs": [
+              "playbook_compromised_app.md",
+              "playbook_compromised_app.md",
+              "playbook_compromised_app.md",
+              "playbook_compromised_app.md",
+              "playbook_compromised_app.md"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "generation": {
+    "summary": {
+      "in_corpus_count": 15,
+      "out_of_corpus_count": 5,
+      "has_citation_marker_count": 15,
+      "cited_expected_doc_count": 12,
+      "retrieval_hit_count": 13,
+      "abstained_correctly_count": 5
+    },
+    "per_question": [
+      {
+        "id": "Q01",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "What does Windows Event ID 4625 indicate, and what Process Name monitoring recommendations are given for it?",
+        "expected_doc": "win_event_4625_failed_logon.md",
+        "expected_chunk_ids": [
+          "win_event_4625_failed_logon__019"
+        ],
+        "expected_answer": "Event ID 4625(F) indicates 'An account failed to log on.' Microsoft recommends monitoring events where Process Name does not match a pre-defined expected value, is outside standard folders (such as System32 or Program Files), or is located in a restricted folder (such as Temporary Internet Files).",
+        "generated_answer": "Windows Event ID 4625 indicates \"An account failed to log on.\" [1]\n\nFor this event, the following Process Name monitoring recommendations are given:\n\n* If you have a pre-defined \"**Process Name**\" for the process reported in this event, monitor all events with \"**Process Name**\" not equal to your defined value.\n* You can monitor to see if \"**Process Name**\" is not in a standard folder (for example, not in **System32** or **Program Files**) or is in a restricted folder (for example, **Temporary Internet Files**).\n\nSources:\n[1] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "win_event_4625_failed_logon__019",
+            "doc_name": "win_event_4625_failed_logon.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625",
+            "score": 0.031319,
+            "text": "For 4625(F): An account failed to log on.\n\nImportant\n\nFor this event, also see Appendix A: Security monitoring recommendations for many audit events.\n\n- If you have a pre-defined \"**Process Name**\" for the process reported in this event, monitor all events with \"**Process Name**\" not equal to your defined value.\n- You can monitor to see if \"**Process Name**\" is not in a standard folder (for example, not in **System32** or **Program Files**) or is in a restricted folder (for example, **Temporary Internet Files**)."
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__015",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.031281,
+            "text": "this process ID with a process ID in other events, for example, \"4688: A new process has been created\" **Process Information\\New Process ID**.\n\n- **Creator Process Name** \\[Version 2\\] \\[Type = UnicodeString\\]**:** full path and the name of the executable for the process.\n- **Process Command Line** \\[Version 1, 2\\] \\[Type = UnicodeString\\]**:** contains the name of executable and arguments which were passed to it. You must enable \"Administrative Templates\\System\\Audit Process Creation\\Include command line in process creation events\" group policy to include command line in process creation events:\nBy default **Process Command Line** field is empty.\n\n## Security Monitoring Recommendations\n\nFor 4688(S): A new process has been created."
+          },
+          {
+            "chunk_id": "win_event_4625_failed_logon__001",
+            "doc_name": "win_event_4625_failed_logon.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625",
+            "score": 0.030018,
+            "text": "controllers, member servers, and workstations.\n\nNote\n\nFor recommendations, see Security Monitoring Recommendations for this event.\n\n**Event XML:**\n\n```\n- <Event xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\">\n- <System>\n <Provider Name=\"Microsoft-Windows-Security-Auditing\" Guid=\"{54849625-5478-4994-A5BA-3E3B0328C30D}\" /> \n <EventID>4625</EventID> \n <Version>0</Version> \n <Level>0</Level> \n <Task>12546</Task> \n <Opcode>0</Opcode> \n <Keywords>0x8010000000000000</Keywords> \n <TimeCreated SystemTime=\"2015-09-08T22:54:54.962511700Z\" /> \n <EventRecordID>229977</EventRecordID> \n <Correlation /> \n <Execution ProcessID=\"516\" ThreadID=\"3240\" /> \n <Channel>Security</Channel> \n <Computer>DC01.contoso.local</Computer> \n <Security /> \n </System>\n- <EventData>\n <Data Name=\"SubjectUserSid\">S-1-5-18</Data> \n <Data Name=\"SubjectUserName\">DC01$</Data> \n <Data"
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__001",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.029437,
+            "text": "generates every time a new process starts.\n\n> \\[Note\\] For recommendations, see Security Monitoring Recommendations for this event.\n\n**Event XML:**\n\n```\n- <Event xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\">\n- <System>\n <Provider Name=\"Microsoft-Windows-Security-Auditing\" Guid=\"{54849625-5478-4994-A5BA-3E3B0328C30D}\" /> \n <EventID>4688</EventID> \n <Version>2</Version> \n <Level>0</Level> \n <Task>13312</Task> \n <Opcode>0</Opcode> \n <Keywords>0x8020000000000000</Keywords> \n <TimeCreated SystemTime=\"2015-11-12T02:24:52.377352500Z\" /> \n <EventRecordID>2814</EventRecordID> \n <Correlation /> \n <Execution ProcessID=\"4\" ThreadID=\"400\" /> \n <Channel>Security</Channel> \n <Computer>WIN-GG82ULGC9GO.contoso.local</Computer> \n <Security /> \n </System>\n- <EventData>\n <Data Name=\"SubjectUserSid\">S-1-5-18</Data> \n <Data Name=\"SubjectUserName\">WIN-GG82ULGC9GO$</Data> \n <Data"
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__016",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.028283,
+            "text": "events:\nBy default **Process Command Line** field is empty.\n\n## Security Monitoring Recommendations\n\nFor 4688(S): A new process has been created.\n\n| **Type of monitoring required** | **Recommendation** | \n|---|---|\n| **High-value accounts**: You might have high-value domain or local accounts for which you need to monitor each action. Examples of high-value accounts are database administrators, built-in local administrator account, domain administrators, service accounts, domain controller accounts and so on. | Monitor all events with the **\"Creator Subject\\Security ID\"** or **\"Target Subject\\Security ID\"** that corresponds to the high-value account or accounts. | \n| **Anomalies or malicious actions**: You might have specific requirements for detecting anomalies or monitoring potential malicious actions. For example, you might need to monitor for use of an account outside of working"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q02",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "In Windows Event ID 4688, what is the default state of the Process Command Line field and which Group Policy setting must be enabled to capture it?",
+        "expected_doc": "win_event_4688_process_creation.md",
+        "expected_chunk_ids": [
+          "win_event_4688_process_creation__015"
+        ],
+        "expected_answer": "By default, the Process Command Line field in Event ID 4688 is empty. To populate it, you must enable the Group Policy setting 'Administrative Templates\\System\\Audit Process Creation\\Include command line in process creation events'.",
+        "generated_answer": "The default state of the Process Command Line field in Windows Event ID 4688 is empty [1]. To capture the command line, you must enable the \"Administrative Templates\\System\\Audit Process Creation\\Include command line in process creation events\" group policy [1].\n\nSources:\n[1] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688\n[2] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "win_event_4688_process_creation__015",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.032787,
+            "text": "this process ID with a process ID in other events, for example, \"4688: A new process has been created\" **Process Information\\New Process ID**.\n\n- **Creator Process Name** \\[Version 2\\] \\[Type = UnicodeString\\]**:** full path and the name of the executable for the process.\n- **Process Command Line** \\[Version 1, 2\\] \\[Type = UnicodeString\\]**:** contains the name of executable and arguments which were passed to it. You must enable \"Administrative Templates\\System\\Audit Process Creation\\Include command line in process creation events\" group policy to include command line in process creation events:\nBy default **Process Command Line** field is empty.\n\n## Security Monitoring Recommendations\n\nFor 4688(S): A new process has been created."
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__003",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.032002,
+            "text": "<Data Name=\"MandatoryLabel\">S-1-16-8192</Data> \n </EventData>\n</Event>\n```\n***Required Server Roles:*** None.\n\n***Minimum OS Version:*** Windows Server 2008, Windows Vista.\n\n**Event Versions:**\n\n- 0 - Windows Server 2008, Windows Vista.\n- 1 - Windows Server 2012 R2, Windows 8.1. \n  - Added \"Process Command Line\" field.\n- 2 - Windows 10. \n  - **Subject** renamed to **Creator Subject**.\n  - Added \"**Target Subject**\" section.\n  - Added \"**Mandatory Label**\" field.\n  - Added \"**Creator Process Name**\" field.\n\n**Field Descriptions:**\n\n**Creator Subject** \\[Value for versions 0 and 1 – **Subject**\\]**:**\n\n- **Security ID** \\[Type = SID\\]**:** SID of account that requested the \"create process\" operation. Event Viewer automatically tries to resolve SIDs and show the account name. If the SID cannot be resolved, you will see the source data in the event."
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__016",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.031258,
+            "text": "events:\nBy default **Process Command Line** field is empty.\n\n## Security Monitoring Recommendations\n\nFor 4688(S): A new process has been created.\n\n| **Type of monitoring required** | **Recommendation** | \n|---|---|\n| **High-value accounts**: You might have high-value domain or local accounts for which you need to monitor each action. Examples of high-value accounts are database administrators, built-in local administrator account, domain administrators, service accounts, domain controller accounts and so on. | Monitor all events with the **\"Creator Subject\\Security ID\"** or **\"Target Subject\\Security ID\"** that corresponds to the high-value account or accounts. | \n| **Anomalies or malicious actions**: You might have specific requirements for detecting anomalies or monitoring potential malicious actions. For example, you might need to monitor for use of an account outside of working"
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__014",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.031054,
+            "text": "| System integrity. | \n| S-1-16-20480 | 0x00005000 | SECURITY\\_MANDATORY\\_PROTECTED\\_PROCESS\\_RID | Protected process. |\n\n- **Creator Process ID** \\[Type = Pointer\\]**:** hexadecimal Process ID of the process which ran the new process. If you convert the hexadecimal value to decimal, you can compare it to the values in Task Manager.\n\n> You can also correlate this process ID with a process ID in other events, for example, \"4688: A new process has been created\" **Process Information\\New Process ID**."
+          },
+          {
+            "chunk_id": "win_event_4672_special_privileges__005",
+            "doc_name": "win_event_4672_special_privileges.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+            "score": 0.027693,
+            "text": "Roles:*** None.\n\n***Minimum OS Version:*** Windows Server 2008, Windows Vista.\n\n***Event Versions:*** 0.\n\n**Field Descriptions:**\n\n**Subject:**\n\n- **Security ID** \\[Type = SID\\]**:** SID of account to which special privileges were assigned. Event Viewer automatically tries to resolve SIDs and show the account name. If the SID cannot be resolved, you will see the source data in the event."
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q03",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "In Windows Event ID 4720 security monitoring recommendations, why should analysts track events where SAM Account Name or User Principal Name is empty or '-'?",
+        "expected_doc": "win_event_4720_user_created.md",
+        "expected_chunk_ids": [
+          "win_event_4720_user_created__022"
+        ],
+        "expected_answer": "For Event ID 4720, SAM Account Name must contain the user account name and User Principal Name should typically not be empty for new user accounts; if either field is empty or '-', it might indicate an anomaly.",
+        "generated_answer": "According to the provided context, analysts should track events where SAM Account Name or User Principal Name is empty or '-' because it might indicate an anomaly [3].\n\nSources:\n[3] Chunk ID: win_event_4720_user_created__022 | Source URL: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4720",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "win_event_4688_process_creation__016",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.030622,
+            "text": "events:\nBy default **Process Command Line** field is empty.\n\n## Security Monitoring Recommendations\n\nFor 4688(S): A new process has been created.\n\n| **Type of monitoring required** | **Recommendation** | \n|---|---|\n| **High-value accounts**: You might have high-value domain or local accounts for which you need to monitor each action. Examples of high-value accounts are database administrators, built-in local administrator account, domain administrators, service accounts, domain controller accounts and so on. | Monitor all events with the **\"Creator Subject\\Security ID\"** or **\"Target Subject\\Security ID\"** that corresponds to the high-value account or accounts. | \n| **Anomalies or malicious actions**: You might have specific requirements for detecting anomalies or monitoring potential malicious actions. For example, you might need to monitor for use of an account outside of working"
+          },
+          {
+            "chunk_id": "win_event_4720_user_created__021",
+            "doc_name": "win_event_4720_user_created.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4720",
+            "score": 0.030018,
+            "text": "See full list of user privileges in “Table 8. User Privileges.”.\n\n## Security Monitoring Recommendations\n\nFor 4720(S): A user account was created.\n\n> **Important**  For this event, also see Appendix A: Security monitoring recommendations for many audit events.\n\n- Some organizations monitor every 4720 event.\n- Consider whether to track the following fields and values:"
+          },
+          {
+            "chunk_id": "win_event_4720_user_created__022",
+            "doc_name": "win_event_4720_user_created.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4720",
+            "score": 0.029214,
+            "text": "recommendations for many audit events.\n\n- Some organizations monitor every 4720 event.\n- Consider whether to track the following fields and values:\n\n| **Field and value to track** | **Reason to track** | \n|---|---|\n| **SAM Account Name** is empty or - | This field must contain the user account name. If it is empty or **-**, it might indicate an anomaly. | \n| **User Principal Name** is empty or - | Typically this field should not be empty for new user accounts. If it is empty or **-**, it might indicate an anomaly. | \n| **Home Directory** is not - **Home Drive** is not - **Script Path** is not - **Profile Path** is not - **User Workstations** is not - | Typically these fields are **-** for new user accounts. Other values might indicate an anomaly and should be monitored. For local accounts these fields should display **\\<value not set>**. | \n| **Password Last Set** is **\\<never>** | This"
+          },
+          {
+            "chunk_id": "win_event_1102_audit_log_cleared__004",
+            "doc_name": "win_event_1102_audit_log_cleared.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102",
+            "score": 0.028571,
+            "text": "- **Account Name** \\[Type = UnicodeString\\]**:** the name of the account that cleared the system security audit log.\n- **Account Domain** \\[Type = UnicodeString\\]**:** subject’s domain or computer name. Formats vary, and include the following:\n  - Domain NETBIOS name example: CONTOSO\n  - Lowercase full domain name: contoso.local\n  - Uppercase full domain name: CONTOSO.LOCAL\n  - For some well-known security principals, such as LOCAL SERVICE or ANONYMOUS LOGON, the value of this field is “NT AUTHORITY”.\n  - For local user accounts, this field will contain the name of the computer or device that this account belongs to, for example: “Win81”.\n- **Logon ID** \\[Type = HexInt64\\]**:** hexadecimal value that can help you correlate this event with recent events that might contain the same Logon ID, for example, “4624: An account was successfully logged on.”\n\n## Security Monitoring Recommendations"
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__021",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.026199,
+            "text": "account names. | Monitor **\"Creator Subject\\Security ID\"** or **\"Target Subject\\Security ID\"** for names that don't comply with naming conventions. |\n\n- If you have a pre-defined \"**New Process Name**\" or **\"Creator Process Name**\" for the process reported in this event, monitor all events with \"**New Process Name**\" or **\"Creator Process Name**\" not equal to your defined value.\n- You can monitor to see if \"**New Process Name**\" or **\"Creator Process Name**\" is not in a standard folder (for example, not in **System32** or **Program Files**) or is in a restricted folder (for example, **Temporary Internet Files**).\n- If you have a pre-defined list of restricted substrings or words in process names (for example \"**mimikatz**\" or \"**cain.exe**\"), check for these substrings in \"**New Process Name**\" or **\"Creator Process Name**.\"\n- It can be unusual for a process to run using a local account"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q04",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "In Windows Event ID 4672, what does SeDebugPrivilege allow and who should be granted this user right?",
+        "expected_doc": "win_event_4672_special_privileges.md",
+        "expected_chunk_ids": [
+          "win_event_4672_special_privileges__011"
+        ],
+        "expected_answer": "SeDebugPrivilege ('Debug programs') is required to debug and adjust the memory of a process owned by another account, allowing a user to attach a debugger to any process or the kernel. Microsoft recommends granting SeDebugPrivilege always and only to Administrators (and developers debugging new system components, not developers debugging their own applications).",
+        "generated_answer": "According to [1], SeDebugPrivilege allows the user to debug and adjust the memory of a process owned by another account, and also enables the user to attach a debugger to any process or to the kernel. This user right provides complete access to sensitive and critical operating system components.\n\nThe recommended practice is to grant SeDebugPrivilege only to Administrators, and not to developers who are debugging their own applications [1].\n\nSources:\n[1] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "win_event_4672_special_privileges__011",
+            "doc_name": "win_event_4672_special_privileges.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+            "score": 0.032787,
+            "text": "includes the privilege), rather than creating a separate user account and assigning this privilege to it. | \n| SeDebugPrivilege | Debug programs | Required to debug and adjust the memory of a process owned by another account. With this privilege, the user can attach a debugger to any process or to the kernel. We recommend that SeDebugPrivilege always be granted to Administrators, and only to Administrators. Developers who are debugging their own applications do not need this user right. Developers who are debugging new system components need this user right. This user right provides complete access to sensitive and critical operating system components. | \n| SeEnableDelegationPrivilege | Enable computer and user accounts to be trusted for delegation | Required to mark user and computer accounts as trusted for delegation. With this privilege, the user can set the **Trusted for"
+          },
+          {
+            "chunk_id": "win_event_4672_special_privileges__016",
+            "doc_name": "win_event_4672_special_privileges.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+            "score": 0.030536,
+            "text": "system | This privilege identifies its holder as part of the trusted computer base. This user right allows a process to impersonate any user without authentication. The process can therefore gain access to the same local resources as that user. |\n\n## Security Monitoring Recommendations\n\nFor 4672(S): Special privileges assigned to new logon.\n\n> **Important**  For this event, also see Appendix A: Security monitoring recommendations for many audit events."
+          },
+          {
+            "chunk_id": "win_event_4672_special_privileges__017",
+            "doc_name": "win_event_4672_special_privileges.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+            "score": 0.029828,
+            "text": "privileges assigned to new logon.\n\n> **Important**  For this event, also see Appendix A: Security monitoring recommendations for many audit events.\n\n- Monitor for this event where “**Subject\\Security ID**” is *not* one of these well-known security principals: LOCAL SYSTEM, NETWORK SERVICE, LOCAL SERVICE, and where “**Subject\\Security ID**” is not an administrative account that is expected to have the listed **Privileges**.\n- If you have a list of specific privileges which should never be granted, or granted only to a few accounts (for example, SeDebugPrivilege), use this event to monitor for those “**Privileges**.”\n\n- If you are required to monitor any of the sensitive privileges in the Event Description for this event, search for those specific privileges in the event."
+          },
+          {
+            "chunk_id": "win_event_4672_special_privileges__015",
+            "doc_name": "win_event_4672_special_privileges.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4672",
+            "score": 0.029199,
+            "text": "view and clear the security log. | \n| SeSystemEnvironmentPrivilege | Modify firmware environment values | Required to modify the nonvolatile RAM of systems that use this type of memory to store configuration information. | \n| SeTakeOwnershipPrivilege | Take ownership of files or other objects | Required to take ownership of an object without being granted discretionary access. This privilege allows the owner value to be set only to those values that the holder may legitimately assign as the owner of an object. With this privilege, the user can take ownership of any securable object in the system, including Active Directory objects, files and folders, printers, registry keys, processes, and threads. | \n| SeTcbPrivilege | Act as part of the operating system | This privilege identifies its holder as part of the trusted computer base. This user right allows a process to impersonate any user"
+          },
+          {
+            "chunk_id": "win_event_4720_user_created__004",
+            "doc_name": "win_event_4720_user_created.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4720",
+            "score": 0.028083,
+            "text": "Roles:*** None.\n\n***Minimum OS Version:*** Windows Server 2008, Windows Vista.\n\n***Event Versions:*** 0.\n\n**Field Descriptions:**\n\n**Subject:**\n\n- **Security ID** \\[Type = SID\\]**:** SID of account that requested the “create user account” operation. Event Viewer automatically tries to resolve SIDs and show the account name. If the SID cannot be resolved, you will see the source data in the event."
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q05",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "How does MITRE ATT&CK analytic DET0363 / AN1030 detect LSASS memory credential dumping (T1003.001)?",
+        "expected_doc": "mitre_T1003_001_lsass.md",
+        "expected_chunk_ids": [
+          "mitre_T1003_001_lsass__022"
+        ],
+        "expected_answer": "Analytic DET0363 (AN1030) detects when a non-privileged or abnormal process attempts to open a handle with full access (0x1F0FFF) to lsass.exe and subsequently invokes a memory dump, file creation, or registry modification indicative of credential scraping.",
+        "generated_answer": "According to the provided context, DET0363 / AN1030 detects LSASS memory credential dumping (T1003.001) by monitoring for a specific behavior chain:\n\n\"A non-privileged or abnormal process attempts to open a handle with full access (0x1F0FFF) to lsass.exe and subsequently invokes memory dump, file creation, or registry modification indicative of credential scraping.\"\n\nThis behavior chain is indicative of staged credential theft activity.\n\nSources:\n[1] https://attack.mitre.org/techniques/T1003/001/\n[3] https://attack.mitre.org/techniques/T1003/001/",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1003_001_lsass__022",
+            "doc_name": "mitre_T1003_001_lsass.md",
+            "source_url": "https://attack.mitre.org/techniques/T1003/001/",
+            "score": 0.032522,
+            "text": "Process Integrity | On Windows 8.1 and Windows Server 2012 R2, enable Protected Process Light for LSA.<sup>\\[123\\]</sup> | \n| M1017 | User Training | Limit credential overlap across accounts and systems by training users and administrators not to use the same password for multiple accounts. |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0363 | Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence | AN1030 | A non-privileged or abnormal process attempts to open a handle with full access (0x1F0FFF) to lsass.exe and subsequently invokes memory dump, file creation, or registry modification indicative of credential scraping. This behavior chain reflects staged credential theft activity. |"
+          },
+          {
+            "chunk_id": "mitre_T1003_001_lsass__000",
+            "doc_name": "mitre_T1003_001_lsass.md",
+            "source_url": "https://attack.mitre.org/techniques/T1003/001/",
+            "score": 0.032522,
+            "text": "| ID | Name | \n|---|---|\n| T1003.001 | LSASS Memory | \n| T1003.002 | Security Account Manager | \n| T1003.003 | NTDS | \n| T1003.004 | LSA Secrets | \n| T1003.005 | Cached Domain Credentials | \n| T1003.006 | DCSync | \n| T1003.007 | Proc Filesystem | \n| T1003.008 | /etc/passwd and /etc/shadow |\n\nAdversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS). After a user logs on, the system generates and stores a variety of credential materials in LSASS process memory. These credential materials can be harvested by an administrative user or SYSTEM and used to conduct Lateral Movement using Use Alternate Authentication Material.\n\nAs well as in-memory techniques, the LSASS process memory can be dumped from the target host and analyzed on a local system.\n\nFor example, on the target host use procdump:"
+          },
+          {
+            "chunk_id": "mitre_T1003_001_lsass__013",
+            "doc_name": "mitre_T1003_001_lsass.md",
+            "source_url": "https://attack.mitre.org/techniques/T1003/001/",
+            "score": 0.031258,
+            "text": "| \n| G1051 | Medusa Group | Medusa Group has leveraged Mimikatz to dump LSASS to harvest credentials.<sup>\\[70\\]</sup> | \n| S0002 | Mimikatz | Mimikatz performs credential dumping to obtain account and password information useful in gaining access to additional systems and enterprise network resources. It contains functionality to acquire information about credentials in many ways, including from the LSASS Memory.<sup>\\[71\\]</sup><sup>\\[72\\]</sup><sup>\\[73\\]</sup><sup>\\[74\\]</sup> | \n| G1054 | MirrorFace | MirrorFace has dumped LSASS memory for credential access.<sup>\\[75\\]</sup> | \n| G1036 | Moonstone Sleet | Moonstone Sleet retrieved credentials from LSASS memory.<sup>\\[76\\]</sup> | \n| G0069 | MuddyWater | MuddyWater has performed credential dumping with Mimikatz and procdump64.exe.<sup>\\[77\\]</sup><sup>\\[78\\]</sup><sup>\\[79\\]</sup> | \n| G0129 | Mustang Panda | Mustang Panda has"
+          },
+          {
+            "chunk_id": "mitre_T1003_001_lsass__009",
+            "doc_name": "mitre_T1003_001_lsass.md",
+            "source_url": "https://attack.mitre.org/techniques/T1003/001/",
+            "score": 0.029877,
+            "text": "memory.<sup>\\[35\\]</sup><sup>\\[36\\]</sup> | \n| S0367 | Emotet | Emotet has been observed dropping and executing password grabber modules including Mimikatz.<sup>\\[37\\]</sup><sup>\\[38\\]</sup> | \n| S0363 | Empire | Empire contains an implementation of Mimikatz to gather credentials from memory.<sup>\\[39\\]</sup> | \n| G1016 | FIN13 | FIN13 has obtained memory dumps with ProcDump to parse and extract credentials from a victim's LSASS process memory with Mimikatz.<sup>\\[40\\]</sup><sup>\\[41\\]</sup> | \n| G0037 | FIN6 | FIN6 has used Windows Credential Editor for credential dumping.<sup>\\[42\\]</sup><sup>\\[43\\]</sup> | \n| G0061 | FIN8 | FIN8 harvests credentials using Invoke-Mimikatz or Windows Credentials Editor (WCE).<sup>\\[44\\]</sup> | \n| G0117 | Fox Kitten | Fox Kitten has used prodump to dump credentials from LSASS.<sup>\\[45\\]</sup> | \n| G0093 | GALLIUM | GALLIUM used a modified version of"
+          },
+          {
+            "chunk_id": "mitre_T1003_001_lsass__008",
+            "doc_name": "mitre_T1003_001_lsass.md",
+            "source_url": "https://attack.mitre.org/techniques/T1003/001/",
+            "score": 0.029851,
+            "text": "dump password hashes.<sup>\\[30\\]</sup> | \n| S0046 | CozyCar | CozyCar has executed Mimikatz to harvest stored credentials from the victim and further victim penetration.<sup>\\[31\\]</sup> | \n| C0029 | Cutting Edge | During Cutting Edge, threat actors used Task Manager to dump LSASS memory from Windows devices to disk.<sup>\\[32\\]</sup> | \n| S0187 | Daserf | Daserf leverages Mimikatz and Windows Credential Editor to steal credentials.<sup>\\[33\\]</sup> | \n| G1006 | Earth Lusca | Earth Lusca has used ProcDump to obtain the hashes of credentials by dumping the memory of the LSASS process.<sup>\\[34\\]</sup> | \n| G1003 | Ember Bear | Ember Bear uses legitimate Sysinternals tools such as procdump to dump LSASS memory.<sup>\\[35\\]</sup><sup>\\[36\\]</sup> | \n| S0367 | Emotet | Emotet has been observed dropping and executing password grabber modules including"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q06",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "What mitigations (M1038 and M1026) and detection analytic (DET0455) are listed for PowerShell abuse (T1059.001)?",
+        "expected_doc": "mitre_T1059_001_powershell.md",
+        "expected_chunk_ids": [
+          "mitre_T1059_001_powershell__050",
+          "mitre_T1059_001_powershell__051"
+        ],
+        "expected_answer": "Mitigations include Execution Prevention (M1038) using application control and PowerShell Constrained Language mode to restrict dangerous language elements like Add-Type, and Privileged Account Management (M1026) restricting PowerShell execution policy to administrators and using PowerShell JEA to sandbox remote sessions. Analytic DET0455 (AN1252) detects behavioral chains where PowerShell is launched with encoded commands, unusual parent processes, or suspicious modules loaded, covering both direct (powershell.exe) and indirect (.NET automation) invocations.",
+        "generated_answer": "Based on the provided context, the following mitigations and detection analytic are listed for PowerShell abuse (T1059.001):\n\nMitigations:\n\n* M1038: Execution Prevention - Use application control where appropriate. PowerShell Constrained Language mode can be used to restrict access to sensitive or otherwise dangerous language elements such as those used to execute arbitrary Windows APIs or files (e.g., `Add-Type`). [5]\n* M1026: Privileged Account Management - When PowerShell is necessary, consider restricting PowerShell execution policy to administrators. Be aware that there are methods of bypassing the PowerShell execution policy, depending on environment configuration. PowerShell JEA (Just Enough Administration) may also be used to sandbox administration and limit what commands admins/users can execute through remote PowerShell sessions. [5]\n\nDetection Analytic:\n\n* DET0455: Abuse of PowerShell for Arbitrary Execution - Detects behavioral chains where PowerShell is launched with encoded commands, unusual parent processes, or suspicious modules loaded, potentially followed by network connections or child process spawning. Supports detection of both direct (powershell.exe) and indirect (.NET automation) invocations. [1]\n\nSources:\n[1] https://attack.mitre.org/techniques/T1059/001/\n[5] https://attack.mitre.org/techniques/T1059/001/",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1059_001_powershell__051",
+            "doc_name": "mitre_T1059_001_powershell.md",
+            "source_url": "https://attack.mitre.org/techniques/T1059/001/",
+            "score": 0.032787,
+            "text": "may also be used to sandbox administration and limit what commands admins/users can execute through remote PowerShell sessions.<sup>\\[371\\]</sup> |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0455 | Abuse of PowerShell for Arbitrary Execution | AN1252 | Detects behavioral chains where PowerShell is launched with encoded commands, unusual parent processes, or suspicious modules loaded, potentially followed by network connections or child process spawning. Supports detection of both direct (powershell.exe) and indirect (.NET automation) invocations. |"
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__022",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.030835,
+            "text": "as a form of multi-factor authentication (MFA). Train users to only accept valid push notifications and to report suspicious push notifications. |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0560 | Detection of Valid Account Abuse Across Platforms | AN1543 | Detection of compromised or misused valid accounts via anomalous logon patterns, abnormal logon types, and inconsistent geographic or time-based activity across Windows endpoints. | \n|  |  | AN1544 | Detection of valid account misuse through SSH logins, sudo/su abuse, and service account anomalies outside expected patterns. | \n|  |  | AN1545 | Detection of interactive and remote logins by service accounts or users at unusual times, with unexpected child process activity. | \n|  |  | AN1546 | Detection of valid account abuse in IdP logs via geographic anomalies, impossible travel, risky sign-ins, and"
+          },
+          {
+            "chunk_id": "mitre_T1059_001_powershell__049",
+            "doc_name": "mitre_T1059_001_powershell.md",
+            "source_url": "https://attack.mitre.org/techniques/T1059/001/",
+            "score": 0.030415,
+            "text": "Windows controls.<sup>\\[367\\]</sup> | \n| S0330 | Zeus Panda | Zeus Panda uses PowerShell to download and execute the payload.<sup>\\[368\\]</sup> |\n\n| ID | Mitigation | Description | \n|---|---|---|\n| M1049 | Antivirus/Antimalware | Anti-virus can be used to automatically quarantine suspicious files. | \n| M1045 | Code Signing | Set PowerShell execution policy to execute only signed scripts. | \n| M1042 | Disable or Remove Feature or Program | It may be possible to remove PowerShell from systems when not needed, but a review should be performed to assess the impact to an environment, since it could be in use for many legitimate purposes and administrative functions. Disable/restrict the WinRM Service to help prevent uses of PowerShell for remote execution. | \n| M1038 | Execution Prevention | Use application control where appropriate. PowerShell Constrained Language mode can be used to"
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__039",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.029139,
+            "text": "within the environment. | \n| M1017 | User Training | Users can be trained to identify social engineering techniques and spearphishing emails. |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0236 | Detection Strategy for Spearphishing Attachment across OS Platforms | AN0655 | Detection of spearphishing attachments by correlating suspicious email delivery with subsequent file creation and abnormal process execution (e.g., Office spawning PowerShell or CMD). Behavior chain includes inbound email metadata → attachment stored on disk → process execution → outbound network activity. | \n|  |  | AN0656 | Phishing attachments executed on Linux systems are detected by linking email logs to file creation in mail directories and subsequent suspicious process execution. Look for unexpected binaries or scripts spawned from user mail directories and anomalous outbound"
+          },
+          {
+            "chunk_id": "mitre_T1059_001_powershell__050",
+            "doc_name": "mitre_T1059_001_powershell.md",
+            "source_url": "https://attack.mitre.org/techniques/T1059/001/",
+            "score": 0.015873,
+            "text": "remote execution. | \n| M1038 | Execution Prevention | Use application control where appropriate. PowerShell Constrained Language mode can be used to restrict access to sensitive or otherwise dangerous language elements such as those used to execute arbitrary Windows APIs or files (e.g., `Add-Type`).<sup>\\[369\\]</sup> | \n| M1026 | Privileged Account Management | When PowerShell is necessary, consider restricting PowerShell execution policy to administrators. Be aware that there are methods of bypassing the PowerShell execution policy, depending on environment configuration.<sup>\\[370\\]</sup> PowerShell JEA (Just Enough Administration) may also be used to sandbox administration and limit what commands admins/users can execute through remote PowerShell sessions.<sup>\\[371\\]</sup> |"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q07",
+        "query_type": "lexical",
+        "in_corpus": true,
+        "question": "What mitigations (M1032, M1027, M1018) and detection strategy (DET0463) does MITRE ATT&CK recommend for Brute Force (T1110)?",
+        "expected_doc": "mitre_T1110_brute_force.md",
+        "expected_chunk_ids": [
+          "mitre_T1110_brute_force__008",
+          "mitre_T1110_brute_force__009"
+        ],
+        "expected_answer": "Mitigations include enabling Multi-factor Authentication (M1032) especially on externally facing services, following NIST guidelines for Password Policies (M1027), and proactively resetting accounts known to be part of breached credentials (M1018). Detection strategy DET0463 correlates brute force authentication failures across platforms, including high volumes of failed logons followed by success (AN1275/AN1276), password spraying across user pools in short intervals (AN1277), failed authentications in unified logs (AN1278), and excessive login attempts followed by success on SaaS apps (AN1279).",
+        "generated_answer": "Based on the provided context, MITRE ATT&CK recommends the following for Brute Force (T1110):\n\n**Mitigations:**\n\n1. Use multi-factor authentication (M1032) [1]\n2. Refer to NIST guidelines when creating password policies (M1027) [1]\n3. Proactively reset accounts that are known to be part of breached credentials either immediately, or after detecting bruteforce attempts (M1018) [2]\n\n**Detection Strategy:**\n\n1. Use the detection strategy \"Brute Force Authentication Failures with Multi-Platform Log Correlation\" (DET0463) [2]\n\nSources:\n[1] https://attack.mitre.org/techniques/T1110/\n[2] https://attack.mitre.org/techniques/T1110/",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1110_brute_force__008",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.032522,
+            "text": "| \n| M1032 | Multi-factor Authentication | Use multi-factor authentication. Where possible, also enable multi-factor authentication on externally facing services. | \n| M1027 | Password Policies | Refer to NIST guidelines when creating password policies.<sup>\\[36\\]</sup> | \n| M1018 | User Account Management | Proactively reset accounts that are known to be part of breached credentials either immediately, or after detecting bruteforce attempts. |"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__009",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.032002,
+            "text": "| Proactively reset accounts that are known to be part of breached credentials either immediately, or after detecting bruteforce attempts. |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0463 | Brute Force Authentication Failures with Multi-Platform Log Correlation | AN1275 | High volume of failed logon attempts followed by a successful one from a suspicious user, host, or timeframe | \n|  |  | AN1276 | Multiple authentication failures for valid or invalid users followed by success from same IP/user | \n|  |  | AN1277 | Password spraying or brute force attempts across user pool within short time intervals | \n|  |  | AN1278 | Multiple failed authentications in unified logs (e.g., loginwindow or sshd) | \n|  |  | AN1279 | Excessive login attempts followed by success from SaaS apps like O365, Dropbox, etc. |"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__004",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.030331,
+            "text": "| S0488 | CrackMapExec | CrackMapExec can brute force supplied user credentials across a network range.<sup>\\[13\\]</sup> | \n| G0105 | DarkVishnya | DarkVishnya used brute-force attack to obtain login data.<sup>\\[14\\]</sup> | \n| G0035 | Dragonfly | Dragonfly has attempted to brute force credentials to gain access.<sup>\\[15\\]</sup> | \n| G1003 | Ember Bear | Ember Bear used the `su-bruteforce` tool to brute force specific users using the `su` command.<sup>\\[16\\]</sup> | \n| G0053 | FIN5 | FIN5 has has used the tool GET2 Penetrator to look for remote login and hard-coded credentials.<sup>\\[17\\]</sup><sup>\\[18\\]</sup> | \n| G0117 | Fox Kitten | Fox Kitten has brute forced RDP credentials.<sup>\\[19\\]</sup> | \n| G1001 | HEXANE | HEXANE has used brute force attacks to compromise valid credentials.<sup>\\[20\\]</sup> | \n| S0599 | Kinsing | Kinsing has attempted to brute force hosts over"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__007",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.030077,
+            "text": "| \n| G1055 | VOID MANTICORE | VOID MANTICORE has conducted brute-force attempts against organizational VPN infrastructure.<sup>\\[33\\]</sup> |\n\n| ID | Mitigation | Description | \n|---|---|---|\n| M1036 | Account Use Policies | Set account lockout policies after a certain number of failed login attempts to prevent passwords from being guessed. Too strict a policy may create a denial of service condition and render environments un-usable, with all accounts used in the brute force being locked-out. Use conditional access policies to block logins from non-compliant devices or from outside defined organization IP ranges.<sup>\\[34\\]</sup> Consider blocking risky authentication requests, such as those originating from anonymizing services/proxies.<sup>\\[35\\]</sup> | \n| M1032 | Multi-factor Authentication | Use multi-factor authentication. Where possible, also enable multi-factor authentication"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__002",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.028778,
+            "text": "access policies, they may change their infrastructure until they match the victim’s location and therefore bypass those policies.<sup>\\[3\\]</sup>\n\n| ID | Name | Description | \n|---|---|---|\n| C0025 | 2016 Ukraine Electric Power Attack | During the 2016 Ukraine Electric Power Attack, Sandworm Team used a script to attempt RPC authentication against a number of hosts.<sup>\\[2\\]</sup> | \n| G1030 | Agrius | Agrius engaged in various brute forcing activities via SMB in victim environments.<sup>\\[4\\]</sup> | \n| C0064 | AI-Assisted Breach of Mexico's Government Infrastructure | During the AI-Assisted Breach of Mexico's Government Infrastructure, the adversary tasked Claude Code with attempting to brute force SSH connections to systems. <sup>\\[5\\]</sup> | \n| G0007 | APT28 | APT28 can perform brute force attacks to obtain credentials.<sup>\\[6\\]</sup><sup>\\[1\\]</sup><sup>\\[7\\]</sup> | \n| G0082 |"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q08",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "If someone wipes the Windows Security event log to hide their tracks, which fields help identify who performed the action and how should analysts treat this alert?",
+        "expected_doc": "win_event_1102_audit_log_cleared.md",
+        "expected_chunk_ids": [
+          "win_event_1102_audit_log_cleared__004",
+          "win_event_1102_audit_log_cleared__005"
+        ],
+        "expected_answer": "Analysts should inspect Account Name (the account that cleared the security audit log), Account Domain, and Logon ID (to correlate with recent logon events such as 4624). Because there is rarely a need to manually clear the Security event log, organizations should monitor this event and investigate why the action was performed.",
+        "generated_answer": "Based on the provided context, if someone wipes the Windows Security event log to hide their tracks, the fields that help identify who performed the action are:\n\n* **Provider Name**: Microsoft-Windows-Eventlog [1]\n* **SubjectUserSid**: S-1-5-18 [4]\n* **SubjectUserName**: DC01$ [4]\n\nThese fields indicate that the action was performed by the system account \"DC01$\".\n\nAnalysts should treat this alert as a potential security incident and investigate further to confirm the attack. According to [3], if the IsAdminContent is set to 'True', it indicates that someone might have granted broad access to data, which could be a sign of an attack.\n\nSources:\n[1] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102\n[3] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent\n[4] https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "win_event_1102_audit_log_cleared__005",
+            "doc_name": "win_event_1102_audit_log_cleared.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102",
+            "score": 0.032018,
+            "text": "events that might contain the same Logon ID, for example, “4624: An account was successfully logged on.”\n\n## Security Monitoring Recommendations\n\nFor 1102(S): The audit log was cleared.\n\n> **Important**  For this event, also see Appendix A: Security monitoring recommendations for many audit events.\n\n- Typically you should not see this event. There is no need to manually clear the Security event log in most cases. We recommend monitoring this event and investigating why this action was performed."
+          },
+          {
+            "chunk_id": "win_event_1102_audit_log_cleared__001",
+            "doc_name": "win_event_1102_audit_log_cleared.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102",
+            "score": 0.016393,
+            "text": "Windows Security audit log was cleared.\n\n> **Note**  For recommendations, see Security Monitoring Recommendations for this event.\n\n**Event XML:**\n\n```\n- <Event xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\">\n- <System>\n <Provider Name=\"Microsoft-Windows-Eventlog\" Guid=\"{fc65ddd8-d6ef-4962-83d5-6e5cfe9ce148}\" /> \n <EventID>1102</EventID> \n <Version>0</Version> \n <Level>4</Level> \n <Task>104</Task> \n <Opcode>0</Opcode> \n <Keywords>0x4020000000000000</Keywords> \n <TimeCreated SystemTime=\"2015-10-16T00:39:58.656871200Z\" /> \n <EventRecordID>1087729</EventRecordID> \n <Correlation /> \n <Execution ProcessID=\"820\" ThreadID=\"2644\" /> \n <Channel>Security</Channel> \n <Computer>DC01.contoso.local</Computer> \n <Security /> \n </System>\n- <UserData>\n- <LogFileCleared xmlns=\"http://manifests.microsoft.com/win/2004/08/windows/eventlog\">"
+          },
+          {
+            "chunk_id": "playbook_app_consent__031",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.016129,
+            "text": "activity.\n6. Check whether IsAdminContent is set to 'True'. Note This process can take from 30 minutes up to 24 hours for the corresponding audit log entry to be displayed in the search results after an event occurs. The extent of time that an audit record is retained and is searchable in the audit log depends on your Microsoft 365 subscription, and specifically the type of the license that is assigned to a specific user. **If this value is true, it indicates that someone might have granted broad access to data. If this is unexpected, take immediate steps to confirm an attack.**\n\n## How to confirm an attack?\n\nIf you have one or more instances of the IoCs previously listed, you need to do further investigation to positively confirm that the attack occurred.\n\n### Inventory apps with access in your organization"
+          },
+          {
+            "chunk_id": "win_event_4625_failed_logon__001",
+            "doc_name": "win_event_4625_failed_logon.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625",
+            "score": 0.016129,
+            "text": "controllers, member servers, and workstations.\n\nNote\n\nFor recommendations, see Security Monitoring Recommendations for this event.\n\n**Event XML:**\n\n```\n- <Event xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\">\n- <System>\n <Provider Name=\"Microsoft-Windows-Security-Auditing\" Guid=\"{54849625-5478-4994-A5BA-3E3B0328C30D}\" /> \n <EventID>4625</EventID> \n <Version>0</Version> \n <Level>0</Level> \n <Task>12546</Task> \n <Opcode>0</Opcode> \n <Keywords>0x8010000000000000</Keywords> \n <TimeCreated SystemTime=\"2015-09-08T22:54:54.962511700Z\" /> \n <EventRecordID>229977</EventRecordID> \n <Correlation /> \n <Execution ProcessID=\"516\" ThreadID=\"3240\" /> \n <Channel>Security</Channel> \n <Computer>DC01.contoso.local</Computer> \n <Security /> \n </System>\n- <EventData>\n <Data Name=\"SubjectUserSid\">S-1-5-18</Data> \n <Data Name=\"SubjectUserName\">DC01$</Data> \n <Data"
+          },
+          {
+            "chunk_id": "win_event_4688_process_creation__018",
+            "doc_name": "win_event_4688_process_creation.md",
+            "source_url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688",
+            "score": 0.015873,
+            "text": "the only ones allowed to perform actions corresponding to particular events. | If this event corresponds to an \"allowlist-only\" action, review the **\"Creator Subject\\Security ID\"** and **\"Target Subject\\Security ID\"** for accounts that are outside the allowlist. | \n| **Accounts of different types**: You might want to ensure that certain actions are performed only by certain account types, for example, local or domain account, machine or user account, vendor or employee account, and so on. | If this event corresponds to an action you want to monitor for certain account types, review the **\"Creator Subject\\Security ID\"** or **\"Target Subject\\Security ID\"** to see whether the account type is as expected. | \n| **External accounts**: You might be monitoring accounts from another domain, or \"external\" accounts that are not allowed to perform certain actions (represented by certain specific"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q09",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "How can defenders block malicious email attachments at the gateway and detect when an Office document opened from email triggers suspicious execution?",
+        "expected_doc": "mitre_T1566_001_phishing.md",
+        "expected_chunk_ids": [
+          "mitre_T1566_001_phishing__037",
+          "mitre_T1566_001_phishing__039"
+        ],
+        "expected_answer": "Defenders can use intrusion prevention and email scanning systems to remove malicious attachments, block unnecessary file extensions by default (such as .scr, .exe, .pif, .cpl), inspect compressed or encrypted archives (zip, rar), and enforce SPF, DKIM, and DMARC anti-spoofing policies. Detection correlates inbound email metadata with attachment creation on disk, abnormal process execution (such as Office spawning PowerShell or CMD), and outbound network activity.",
+        "generated_answer": "Based on the provided context, defenders can block malicious email attachments at the gateway by:\n\n* Restricting unknown or unused attachments by default [3]\n* Using intrusion prevention systems and systems designed to scan and remove malicious email attachments [3]\n* Enabling anti-spoofing and email authentication mechanisms, such as SPF and DKIM, to filter messages based on validity checks of the sender domain and integrity of messages [3]\n\nTo detect when an Office document opened from email triggers suspicious execution, defenders can:\n\n* Enable auditing and monitoring for email attachments and file transfers to detect and investigate suspicious activity [4]\n* Regularly review logs for anomalies related to attachments containing potentially malicious content, as well as any attempts to execute or interact with these files [4]\n\nSources:\n[3] https://attack.mitre.org/techniques/T1566/001/\n[4] https://attack.mitre.org/techniques/T1566/001/",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1566_001_phishing__001",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.032266,
+            "text": "may also involve social engineering techniques, such as posing as a trusted source.\n\nThere are many options for the attachment such as Microsoft Office documents, executables, PDFs, or archived files. Upon opening the attachment (and potentially clicking past protections), the adversary's payload exploits a vulnerability or directly executes on the user's system. The text of the spearphishing email usually tries to give a plausible reason why the file should be opened, and may explain how to bypass system protections in order to do so. The email may also contain instructions on how to decrypt an attachment, such as a zip file password, in order to evade email boundary defenses. Adversaries frequently manipulate file extensions and icons in order to make attached executables appear to be document files, or files exploiting one application appear to be a file for a different one."
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__003",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.031258,
+            "text": "has used personalized spearphishing attachments.<sup>\\[5\\]</sup> | \n| G0138 | Andariel | Andariel has conducted spearphishing campaigns that included malicious Word or Excel attachments.<sup>\\[6\\]</sup><sup>\\[7\\]</sup> | \n| S0622 | AppleSeed | AppleSeed has been distributed to victims through malicious e-mail attachments.<sup>\\[8\\]</sup> | \n| G0099 | APT-C-36 | APT-C-36 has used spearphishing emails with malicious .pdf and .docx files and password protected RAR attachments to avoid being detected by the email gateway.<sup>\\[9\\]</sup><sup>\\[10\\]</sup><sup>\\[11\\]</sup><sup>\\[11\\]</sup> | \n| G0006 | APT1 | APT1 has sent spearphishing emails containing malicious attachments.<sup>\\[12\\]</sup> | \n| G0005 | APT12 | APT12 has sent emails with malicious Microsoft Office documents and PDFs attached.<sup>\\[13\\]</sup><sup>\\[14\\]</sup> | \n| G0073 | APT19 | APT19 sent spearphishing emails with"
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__037",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.030777,
+            "text": "intrusion prevention systems and systems designed to scan and remove malicious email attachments can be used to block activity. | \n| M1021 | Restrict Web-Based Content | Block unknown or unused attachments by default that should not be transmitted over email as a best practice to prevent some vectors, such as .scr, .exe, .pif, .cpl, etc. Some email scanning devices can open and analyze compressed and encrypted formats, such as zip and rar that may be used to conceal malicious attachments. | \n| M1054 | Software Configuration | Use anti-spoofing and email authentication mechanisms to filter messages based on validity checks of the sender domain (using SPF) and integrity of messages (using DKIM). Enabling these mechanisms within an organization (through policies such as DMARC) may enable recipients (intra-org and cross domain) to perform similar message filtering and"
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__036",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.02938,
+            "text": "| \n| S1013 | ZxxZ | ZxxZ has been distributed via spearphishing emails, usually containing a malicious RTF or Excel attachment.<sup>\\[50\\]</sup> |\n\n| ID | Mitigation | Description | \n|---|---|---|\n| M1049 | Antivirus/Antimalware | Anti-virus can also automatically quarantine suspicious files. | \n| M1047 | Audit | Enable auditing and monitoring for email attachments and file transfers to detect and investigate suspicious activity. Regularly review logs for anomalies related to attachments containing potentially malicious content, as well as any attempts to execute or interact with these files. This practice helps identify spearphishing attempts before they can lead to further compromise. | \n| M1031 | Network Intrusion Prevention | Network intrusion prevention systems and systems designed to scan and remove malicious email attachments can be used to block activity. | \n| M1021 | Restrict"
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__007",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.028778,
+            "text": "is delivered via a malicious Word document inside a zip file.<sup>\\[48\\]</sup> | \n| S0268 | Bisonal | Bisonal has been delivered as malicious email attachments.<sup>\\[49\\]</sup> | \n| G1002 | BITTER | BITTER has sent spearphishing emails with a malicious RTF document or Excel spreadsheet.<sup>\\[50\\]</sup><sup>\\[51\\]</sup> | \n| G0098 | BlackTech | BlackTech has used spearphishing e-mails with malicious password-protected archived files (ZIP or RAR) to deliver malware.<sup>\\[52\\]</sup><sup>\\[53\\]</sup> | \n| S0520 | BLINDINGCAN | BLINDINGCAN has been delivered by phishing emails containing malicious Microsoft Office documents.<sup>\\[54\\]</sup> | \n| G0060 | BRONZE BUTLER | BRONZE BUTLER used spearphishing emails with malicious Microsoft Word attachments to infect victims.<sup>\\[55\\]</sup><sup>\\[56\\]</sup> | \n| S1039 | Bumblebee | Bumblebee has gained execution through luring users into"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q10",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "When adversaries log in using stolen legitimate user credentials instead of deploying malware, how can organizations reduce the risk and spot abuse in identity provider logs?",
+        "expected_doc": "mitre_T1078_valid_accounts.md",
+        "expected_chunk_ids": [
+          "mitre_T1078_valid_accounts__019",
+          "mitre_T1078_valid_accounts__023"
+        ],
+        "expected_answer": "Organizations should implement multi-factor authentication (MFA) across all account types (default, local, domain, and cloud) and change default usernames and passwords on applications and appliances before production deployment. In identity provider (IdP) logs, analysts can detect valid account abuse via geographic anomalies, impossible travel, risky sign-ins, and multiple MFA attempts or failures.",
+        "generated_answer": "To reduce the risk and spot abuse in identity provider logs when adversaries log in using stolen legitimate user credentials, organizations can:\n\n1. Enable Identity Protection and check the \"Risk detections\" report for the user or workload identity \"risk history\" [3].\n2. Ensure that the \"Unusual addition of credentials to an OAuth app\" policy is enabled in Microsoft Defender for Cloud Apps, and check for open alerts [3].\n3. Query the servicePrincipalRiskDetections and user riskDetections APIs to retrieve these risk detections [3].\n\nSources:\n[3] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__000",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.032787,
+            "text": "Adversaries may obtain and abuse credentials of existing accounts as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion. Compromised credentials may be used to bypass access controls placed on various resources on systems within the network and may even be used for persistent access to remote systems and externally available services, such as VPNs, Outlook Web Access, network devices, and remote desktop.<sup>\\[1\\]</sup> Compromised credentials may also grant an adversary increased privilege to specific systems or access to restricted areas of the network. Adversaries may choose not to use malware or tools in conjunction with the legitimate access those credentials provide to make it harder to detect their presence."
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__001",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.031754,
+            "text": "choose not to use malware or tools in conjunction with the legitimate access those credentials provide to make it harder to detect their presence.\n\nIn some cases, adversaries may abuse inactive accounts: for example, those belonging to individuals who are no longer part of an organization. Using these accounts may allow the adversary to evade detection, as the original account user will not be present to identify any anomalous activity taking place on their account.<sup>\\[2\\]</sup>\n\nThe overlap of permissions for local, domain, and cloud accounts across a network of systems is of concern because the adversary may be able to pivot across accounts and systems to reach a high level of access (i.e., domain or enterprise administrator) to bypass access controls set within the enterprise.<sup>\\[3\\]</sup>"
+          },
+          {
+            "chunk_id": "playbook_compromised_app__012",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.031025,
+            "text": "and remediation.\n\nIf you deployed Identity Protection, check the \"Risk detections\" report and in the user or workload identity \"risk history.\"\n\nIf you deployed Microsoft Defender for Cloud Apps, ensure that the \"Unusual addition of credentials to an OAuth app\" policy is enabled, and check for open alerts.\n\nFor more information, see Unusual addition of credentials to an OAuth app.\n\nAdditionally, you can query the servicePrincipalRiskDetections and user riskDetections APIs to retrieve these risk detections.\n\n### Search for anomalous app configuration changes"
+          },
+          {
+            "chunk_id": "playbook_token_theft__001",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.027912,
+            "text": "techniques to compromise resources. Quick response is needed to investigate, contain, and remediate damage resulting from token theft attacks.\n\nA token theft attack occurs when threat actors compromise and replay tokens issued to a user, even if that user has satisfied multifactor authentication. Because authentication requirements are met, the threat actor is granted access to organizational resources by using the stolen token.\n\nLearn more:\n\n## Prerequisites\n\n- Access to the Microsoft Entra ID sign in and audit logs for users and service principals\n- An account with one of the following Microsoft Entra roles assigned:\n  - Security Administrator\n  - Security Reader\n  - Global Reader\n  - Security Operator\n\n## Recommendations\n\nWhile not required, we recommend:"
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__007",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.026671,
+            "text": "is then infected by using the compromised credentials to schedule a task on remote machines that executes the malware.<sup>\\[32\\]</sup> | \n| G0051 | FIN10 | FIN10 has used stolen credentials to connect remotely to victim networks using VPNs protected with only a single factor.<sup>\\[33\\]</sup> | \n| G0085 | FIN4 | FIN4 has used legitimate credentials to hijack email communications.<sup>\\[34\\]</sup><sup>\\[35\\]</sup> | \n| G0053 | FIN5 | FIN5 has used legitimate VPN, RDP, Citrix, or VNC credentials to maintain access to a victim environment.<sup>\\[36\\]</sup><sup>\\[37\\]</sup><sup>\\[38\\]</sup> | \n| G0037 | FIN6 | To move laterally on a victim network, FIN6 has used credentials stolen from various systems on which it gathered usernames and password hashes.<sup>\\[39\\]</sup><sup>\\[40\\]</sup><sup>\\[41\\]</sup> | \n| G0046 | FIN7 | FIN7 has harvested valid administrative credentials for lateral"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": false,
+          "retrieval_hit": false
+        }
+      },
+      {
+        "id": "Q11",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "What are the five high-level workflow stages for investigating a suspected phishing email incident from identification through containment?",
+        "expected_doc": "playbook_phishing.md",
+        "expected_chunk_ids": [
+          "playbook_phishing__006"
+        ],
+        "expected_answer": "The five workflow stages are: (1) identify and confirm the phishing message, (2) scope the impact and affected users, (3) assess user interaction and credential exposure, (4) identify downstream activity, and (5) contain the threat and prevent recurrence.",
+        "generated_answer": "The five high-level workflow stages for investigating a suspected phishing email incident are:\n\n1. Identify and confirm the phishing message.\n2. Scope the impact and affected users.\n3. Assess user interaction and credential exposure.\n4. Identify downstream activity.\n5. Contain the threat and prevent recurrence.\n\nSources:\n[1] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing\n[3] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_phishing__006",
+            "doc_name": "playbook_phishing.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+            "score": 0.032787,
+            "text": "module. Ensure all modules are installed and kept up to date. |\n\n## Workflow\n\nThe phishing investigation workflow follows these high‑level stages:\n\n1. Identify and confirm the phishing message.\n2. Scope the impact and affected users.\n3. Assess user interaction and credential exposure.\n4. Identify downstream activity.\n5. Contain the threat and prevent recurrence\n\nThis workflow helps responders move from detection to containment without skipping critical validation steps.\n\n## What to check\n\nUse this checklist as a quality gate during the investigation."
+          },
+          {
+            "chunk_id": "playbook_phishing__005",
+            "doc_name": "playbook_phishing.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+            "score": 0.032002,
+            "text": "read‑only access to email, alerts, and audit data. | \n| **Endpoint visibility** | Microsoft Defender for Endpoint | If Defender for Endpoint is installed, use it to: - Validate whether users interacted with phishing content. - Identify payload execution. - Correlate endpoint activity with email events. | \n| **Hardware** | A system capable of running PowerShell. |  | \n| **Software** | These PowerShell modules are commonly used during phishing investigations | Microsoft Graph PowerShell SDK Exchange Online PowerShell module Microsoft Entra Incident Response PowerShell module. Ensure all modules are installed and kept up to date. |\n\n## Workflow\n\nThe phishing investigation workflow follows these high‑level stages:"
+          },
+          {
+            "chunk_id": "playbook_phishing__007",
+            "doc_name": "playbook_phishing.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+            "score": 0.032002,
+            "text": "to containment without skipping critical validation steps.\n\n## What to check\n\nUse this checklist as a quality gate during the investigation.\n\n- Identify the phishing email and original Message‑ID\n- Determine all recipients and delivery status\n- Identify whether users interacted with the message\n- Assess credential compromise or malware execution\n- Identify lateral or follow‑on activity\n- Remove malicious messages from mailboxes\n- Reset or secure impacted accounts\n- Improve detections and prevention controls\n\n## Investigation steps\n\n### Step 1: Identify the phishing message\n\n1. Obtain the suspected phishing email.\n2. Extract the Message‑ID from the email headers.\n3. Use message trace to determine: \n   - When the message was received\n   - Which users received it\n   - Whether it was delivered, blocked, or quarantined\n\n### Step 2: Scope affected users"
+          },
+          {
+            "chunk_id": "playbook_phishing__001",
+            "doc_name": "playbook_phishing.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+            "score": 0.030777,
+            "text": "can lead to credential compromise, malware execution, data exfiltration, and lateral movement across identity, email, and endpoint environments.\n\nThe guidance in this article describes what to investigate and why. Product‑specific examples (such as Microsoft Defender XDR or Microsoft Sentinel) are provided as reference implementations.\n\n## Before you start\n\nBefore starting a phishing investigation, ensure that the following baseline readiness requirements are in place. These prerequisites should be completed before an incident occurs as part of incident response planning."
+          },
+          {
+            "chunk_id": "playbook_compromised_app__001",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.028783,
+            "text": "It is part of the incident response guidance for the Security Operations (SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**.\n\n- **Prerequisites:** Covers the specific requirements you need to complete before starting the investigation. For example, logging that should be turned on, roles and permissions required, among others.\n- **Workflow:** Shows the logical flow that you should follow to perform this investigation.\n- **Investigation steps:** Includes a detailed step-by-step guidance for this specific investigation.\n- **Containment steps:** Contains steps on how to disable the compromised applications.\n- **Recovery steps:** Contains high-level steps on how to recover/mitigate from a malicious attack on compromised applications.\n- **References:** Contains other reading and reference materials.\n\n## Prerequisites"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q12",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "After discovering an attacker trying common passwords across many corporate accounts, what containment and recovery controls should a SOC team implement?",
+        "expected_doc": "playbook_password_spray.md",
+        "expected_chunk_ids": [
+          "playbook_password_spray__036",
+          "playbook_password_spray__037"
+        ],
+        "expected_answer": "The team should block legacy authentication, enable MFA and Identity Protection for user and sign-in risk, inspect compromised data (emails, SharePoint, OneDrive, apps), implement Microsoft Entra and on-premises password protection with custom-banned password lists, tag attacker IP ranges in Defender for Cloud Apps for alerting, and integrate ADFS, Microsoft Entra ID, Office 365, and Defender for Cloud Apps logging into the SIEM.",
+        "generated_answer": "Based on the provided context, the SOC team should implement the following containment and recovery controls:\n\n**Containment:**\n\n1. Disable affected user and device accounts [1]\n2. Revoke current tokens [1]\n3. Reset passwords [1]\n4. Disable added credentials and/or devices [1]\n5. Remediate infected devices [1]\n6. Disable suspicious email rules [1]\n7. Roll back changes made by compromised privileged accounts [1]\n\n**Recovery:**\n\n1. Enforce credential resets and multifactor authentication [3]\n2. Review mailbox rules and forwarding settings [3]\n3. Improve email filtering and anti-phishing policies [3]\n4. Update detections and alerts [3]\n5. Update or refine phishing response playbooks [3]\n\n**Additional Considerations:**\n\n1. Determine the security and business effects of disabling user or device accounts, and consider moving to the Recovery stage if it's too great [2]\n2. Review the overlap of permissions for local, domain, and cloud accounts across the network to prevent pivoting and reach a high level of access [5]\n\nSources:\n[1] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft\n[2] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft\n[3] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing\n[5] https://attack.mitre.org/techniques/T1078/",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_token_theft__028",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.032787,
+            "text": "new activities.\n8. Maintain password hygiene. The Password Guidance whitepaper provides recommendations for password management for end users and identity administrators.\n9. Iterate until you discover the affected accounts and devices, and the attack is stopped.\n\n## Recovery\n\nUse the following sections for guidance after investigation and containment.\n\n### Remediation task list\n\nAfter you complete the investigation and containment, remediate the damage:\n\n- Disable affected user and device accounts\n  - Revoke current tokens\n  - Reset passwords\n- Disable added credentials and/or devices\n  - Remediate infected devices\n- Disable suspicious email rules\n- Roll back changes made by compromised privileged accounts\n\n### Delete added credentials and devices"
+          },
+          {
+            "chunk_id": "playbook_token_theft__025",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.030214,
+            "text": "you consider the order of the following guidance. In this example, containment, or mitigation, is prioritized over information gathering.\n\nImportant\n\nDetermine the security and business effects of disabling user or device accounts. If it's too great, consider moving to the Recovery stage.\n\n### Containment task list"
+          },
+          {
+            "chunk_id": "playbook_phishing__010",
+            "doc_name": "playbook_phishing.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing",
+            "score": 0.03009,
+            "text": "### Step 6: Recovery\n\nAfter containment, focus on restoring normal operations and reducing recurrence risk.\n\nRecovery actions may include:\n\n- Enforcing credential resets and multifactor authentication\n- Reviewing mailbox rules and forwarding settings\n- Improving email filtering and anti‑phishing policies\n- Updating detections and alerts\n- Updating or refining phishing response playbooks\n\n## Next steps\n\nLearn more about the SecOps discipline."
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__002",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.029911,
+            "text": "to reach a high level of access (i.e., domain or enterprise administrator) to bypass access controls set within the enterprise.<sup>\\[3\\]</sup>\n\n| ID | Name | Description | \n|---|---|---|\n| C0028 | 2015 Ukraine Electric Power Attack | During the 2015 Ukraine Electric Power Attack, Sandworm Team used valid accounts on the corporate network to escalate privileges, move laterally, and establish persistence within the corporate network. <sup>\\[4\\]</sup> | \n| C0057 | 3CX Supply Chain Attack | During 3CX Supply Chain Attack, AppleJeus has gained access to the 3CX corporate environment through legitimate VPN credentials.<sup>\\[5\\]</sup> | \n| C0064 | AI-Assisted Breach of Mexico's Government Infrastructure | During the AI-Assisted Breach of Mexico's Government Infrastructure, the adversary tasked Claude Code to leverage compromised valid credentials to authenticate to victim hosts and"
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__001",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.027973,
+            "text": "choose not to use malware or tools in conjunction with the legitimate access those credentials provide to make it harder to detect their presence.\n\nIn some cases, adversaries may abuse inactive accounts: for example, those belonging to individuals who are no longer part of an organization. Using these accounts may allow the adversary to evade detection, as the original account user will not be present to identify any anomalous activity taking place on their account.<sup>\\[2\\]</sup>\n\nThe overlap of permissions for local, domain, and cloud accounts across a network of systems is of concern because the adversary may be able to pivot across accounts and systems to reach a high level of access (i.e., domain or enterprise administrator) to bypass access controls set within the enterprise.<sup>\\[3\\]</sup>"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": false,
+          "retrieval_hit": false
+        }
+      },
+      {
+        "id": "Q13",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "An attacker hijacked a user's active cloud session to bypass multi-factor authentication; what are the main containment actions to stop the intrusion?",
+        "expected_doc": "playbook_token_theft.md",
+        "expected_chunk_ids": [
+          "playbook_token_theft__026",
+          "playbook_token_theft__027"
+        ],
+        "expected_answer": "Containment actions include changing passwords for suspected breached accounts, blocking the user and revoking all access in Microsoft Entra ID, marking affected accounts as Compromised in Identity Protection, blocking the attacker's IP address (in Defender for Cloud Apps, Microsoft Entra ID, or the ADFS firewall), enabling MFA and Identity Protection risk policies, checking compromised data via Defender for Cloud Apps, and maintaining password hygiene.",
+        "generated_answer": "Based on the provided context, the main containment actions to stop the intrusion are:\n\n1. Change the password for the compromised account [4].\n2. Block the user [4].\n3. Mark the compromised account as \"*compromised*\" in Microsoft Entra Identity Protection [4].\n4. Block the IP address of the attacker [4].\n\nSources:\n[4] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_password_spray__033",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.032522,
+            "text": "MFA.\n\nSet aside any account that appears to be a normal sign-in, for example, passed MFA, location and IP not out of the ordinary.\n\n### MFA reporting\n\nIt's important to also check MFA logs to determine if an attacker guessed a password but are failing the MFA prompt. The Microsoft Entra multifactor authentication logs show authentication details for events when a user is prompted for multifactor authentication. Check and make sure there are no large suspicious MFA logs in Microsoft Entra ID. For more information, see how to use the sign-ins report to review Microsoft Entra multifactor authentication events.\n\n### Extra checks\n\nIn Defender for Cloud Apps, investigate activities and file access of the compromised account. For more information, see:\n\n- Investigate compromise with Defender for Cloud Apps\n- Investigate anomalies with Defender for Cloud Apps"
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__019",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.031514,
+            "text": "in public cloud storage). | \n| M1032 | Multi-factor Authentication | Implement multi-factor authentication (MFA) across all account types, including default, local, domain, and cloud accounts, to prevent unauthorized access, even if credentials are compromised. MFA provides a critical layer of security by requiring multiple forms of verification beyond just a password. This measure significantly reduces the risk of adversaries abusing valid accounts to gain initial access, escalate privileges, maintain persistence, or evade defenses within your network. | \n| M1027 | Password Policies | Applications and appliances that utilize default username and password should be changed immediately after the installation, and before deployment to a production environment.<sup>\\[106\\]</sup> When possible, applications that use SSH keys should be updated periodically and properly secured. Policies"
+          },
+          {
+            "chunk_id": "playbook_token_theft__026",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.031498,
+            "text": "and business effects of disabling user or device accounts. If it's too great, consider moving to the Recovery stage.\n\n### Containment task list\n\n1. Change the password for accounts suspected of breach, or if the account password was discovered.\n2. Block the user. Revoke user access in Microsoft Entra ID describes how to revoke all access for a user in scenarios that include compromised accounts, employee termination, and other insider threats.\n3. In Microsoft Entra ID Protection, or similar feature, mark relevant accounts as Compromised.\n4. Block the attacker IP address. Tip Attackers can use legitimate virtual private networks (VPNs), which can create more risk as they change IP addresses. If you use Cloud Authentication, block the IP address in Defender for Cloud Apps, or Microsoft Entra ID. If federated, block the IP address at the firewall level in front of the Active Directory"
+          },
+          {
+            "chunk_id": "playbook_password_spray__035",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.029857,
+            "text": "permissions, storage, among others. If there's a data breach, you should inform more agencies, such as the police.\n\n## Immediate remedial actions\n\n1. Change the password of any account that you suspect has been breached or the account password discovered. Additionally, block the user. Make sure you follow the guidelines for revoking emergency access.\n2. Mark any compromised account as \"*compromised*\" in Microsoft Entra Identity Protection.\n3. Block the IP address of the attacker. Be cautious while performing this action as attackers can use legitimate VPNs and could create more risk as they change IP addresses as well. If you're using Cloud Authentication, then block the IP address in Defender for Cloud Apps or Microsoft Entra ID. If federated, you need to block the IP address at the firewall level in front of the ADFS service.\n4. Block legacy authentication if it's being used (this"
+          },
+          {
+            "chunk_id": "playbook_password_spray__030",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.026905,
+            "text": "data as a *.csv* file for analysis. For more information, see Sign-in activity reports in the Microsoft Entra admin center.\n\n### Prioritize findings\n\nIt's important to be able to react to the most critical threat. This threat can indicate that the attacker has successfully obtained access to an account and therefore can access/exfiltrate data; the attacker has the password but might not be able to access the account. For example, they have the password but aren't passing the MFA challenge. Also, the attacker couldn't be guessing passwords correctly but continuing to try. During analysis, prioritize these findings:\n\n- Successful sign-ins by known attacker IP address\n- Interrupted sign-in by known attacker IP address\n- Unsuccessful sign-ins by known attacker IP address\n- Other unknown IP address successful sign-ins\n\n### Check legacy authentication"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": false,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q14",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "If a user was tricked into granting a rogue third-party cloud app unauthorized OAuth permissions, should the SOC delete or disable the application first, and why?",
+        "expected_doc": "playbook_app_consent.md",
+        "expected_chunk_ids": [
+          "playbook_app_consent__036",
+          "playbook_app_consent__037"
+        ],
+        "expected_answer": "The SOC should immediately disable the application rather than only deleting it, and then report it to Microsoft Support. Once disabled in Microsoft Entra, the app cannot obtain new tokens and users cannot sign in or grant consent; if only deleted, the malicious app could return later if another user grants consent again.",
+        "generated_answer": "According to [2], it's recommended to disable the application instead of deleting it. This is because deleting the application might not prevent it from returning later if another user grants consent. Disabling the application ensures it can't obtain new tokens to access data and prevents other users from signing in or granting consent to the app.\n\nSources:\n[2] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_app_consent__036",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.032787,
+            "text": "for more best practices and safeguards against suspicious applications requesting OAuth consent.\n\nIf your organization has the appropriate license:\n\n- Use more OAuth application auditing features in Microsoft Defender for Cloud Apps.\n- Use Azure Monitor Workbooks to monitor permissions and consent related activity. The Consent Insights workbook provides a view of apps by number of failed consent requests. This can be helpful to prioritize applications for administrators to review and decide whether to grant them admin consent.\n\n## How to stop and remediate an illicit consent grant attack?\n\nAfter identifying an application with illicit permissions, **immediately disable the application** following the instructions in Disable an application. Then, contact Microsoft Support to report the malicious application."
+          },
+          {
+            "chunk_id": "playbook_app_consent__037",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.031514,
+            "text": "disable the application** following the instructions in Disable an application. Then, contact Microsoft Support to report the malicious application.\n\nOnce an application is disabled in Microsoft Entra, it can't obtain new tokens to access data, and other users can't sign in or grant consent to the app.\n\nNote\n\nIf you suspect you have encountered a malicious application in your organization, it's better to disable it than to delete it. If you only delete the application, it might return later if another user grants consent. Instead, disable the application to ensure it can't come back later.\n\n## Recommended defenses\n\n### Steps to protect your organization"
+          },
+          {
+            "chunk_id": "playbook_compromised_app__014",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.031498,
+            "text": "added an unauthorized redirect URL.\n- Confirm ownership of the redirect URI that you own to ensure it didn't expire and was claimed by an adversary.\n\nAlso, if you deployed Microsoft Defender for Cloud Apps, check the Azure portal for alerts relating to the application you are currently investigating. Not all alert policies are enabled by default for OAuth apps, so ensure that these policies are all enabled. For more information, see the OAuth app policies. You can also view information about the apps prevalence and recent activity under the **Investigation** > **OAuth Apps** tab.\n\n### Check for suspicious application roles\n\n- You can also use the Audit logs. Filter **Activity** by **Add app role assignment to service principal**.\n- Confirm whether the assigned roles have high privilege.\n- Confirm whether those privileges are necessary.\n\n### Check for unverified commercial apps"
+          },
+          {
+            "chunk_id": "playbook_app_consent__028",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.031025,
+            "text": "Security Copilot.\n\n## Details of consent grant attack\n\n### Attack techniques\n\nWhile each attack tends to vary, the core attack techniques are:\n\n- An attacker registers an app with an OAuth 2.0 provider, such as Microsoft Entra ID.\n- Applications are configured in a way that make them seem legitimate. For example, attackers might use the name of a popular product available in the same ecosystem.\n- The attacker gets a link directly from users, which might be done through conventional email-based phishing, by compromising a nonmalicious website, or through other techniques.\n- The user selects the link and is shown an authentic consent prompt asking them to grant the malicious app permissions to data.\n- If a user selects 'Accept', they grant the app permissions to access sensitive data.\n- The app gets an authorization code, which it redeems for an access token, and potentially a refresh"
+          },
+          {
+            "chunk_id": "playbook_compromised_app__012",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.029631,
+            "text": "and remediation.\n\nIf you deployed Identity Protection, check the \"Risk detections\" report and in the user or workload identity \"risk history.\"\n\nIf you deployed Microsoft Defender for Cloud Apps, ensure that the \"Unusual addition of credentials to an OAuth app\" policy is enabled, and check for open alerts.\n\nFor more information, see Unusual addition of credentials to an OAuth app.\n\nAdditionally, you can query the servicePrincipalRiskDetections and user riskDetections APIs to retrieve these risk detections.\n\n### Search for anomalous app configuration changes"
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q15",
+        "query_type": "semantic",
+        "in_corpus": true,
+        "question": "How should an incident responder clean up stolen credentials and exposed Key Vault secrets for a compromised cloud service principal, and how can they monitor if a disabled or soft-deleted app is re-enabled?",
+        "expected_doc": "playbook_compromised_app.md",
+        "expected_chunk_ids": [
+          "playbook_compromised_app__030",
+          "playbook_compromised_app__032"
+        ],
+        "expected_answer": "Responders should inspect passwordCredentials and keyCredentials on the service principal and remove old credentials using removePassword and removeKey, then rotate Key Vault secrets in priority order: secrets directly exposed via GetSecret calls first, then remaining secrets in exposed KeyVaults, then across exposed subscriptions. After disabling or soft-deleting the app (recoverable for up to 30 days, or permanently removable via deletedItems), set up monitoring in Microsoft Entra audit logs to alert if its state changes back to enabled or recovered.",
+        "generated_answer": "Based on the provided context, here are the steps to clean up stolen credentials and exposed Key Vault secrets for a compromised cloud service principal:\n\n1. Use the Microsoft Graph API to remove old password and key credentials from the service principal [1].\n2. Remediate KeyVault secrets that the Service Principal has access to by rotating them in the following priority:\n\t* Secrets directly exposed with GetSecret calls.\n\t* The rest of the secrets in exposed KeyVaults.\n\t* The rest of the secrets across exposed subscriptions [1].\n3. Check for credentials on Service Principal using Microsoft Graph API, and check both the application and associated service principal objects [2].\n4. Use Audit logs to get information on credential changes on applications and service principals, and filter for **Category** by **Application Management**, and **Activity** by **Update Application – Certificates and secrets management** [3].\n\nTo monitor if a disabled or soft-deleted app is re-enabled, you can:\n\n1. Check the Azure portal for alerts relating to the application if you deployed app governance in Microsoft Defender for Cloud Apps [2].\n2. Check the \"Risk detections\" report and in the user or workload identity \"risk history\" if you deployed Identity Protection [2].\n3. Use Microsoft Graph PowerShell code to disable the sign-in to the app, and monitor for any changes to the application's status [4].\n\nSources:\n[1] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app\n[2] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app\n[3] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app\n[4] https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_compromised_app__030",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.032787,
+            "text": "a multitenant application, and/or registers multiple service principals associated to the application. Perform similar steps to what is previously listed:\n\n- GET \\~/servicePrincipals/{id}\n- Find passwordCredentials and keyCredentials in the response, record all old keyIds\n- Remove all old password and key credentials. Use: ```\nPOST ~/servicePrincipals/{id}/removePassword and POST ~/servicePrincipals/{id}/removeKey for this, respectively.\n```\n\n### Remediate affected Service Principal resources\n\nRemediate KeyVault secrets that the Service Principal has access to by rotating them, in the following priority:\n\n- Secrets directly exposed with GetSecret calls.\n- The rest of the secrets in exposed KeyVaults.\n- The rest of the secrets across exposed subscriptions.\n\nFor more information, see Interactively removing and rolling over the certificates and secrets of a Service Principal or Application."
+          },
+          {
+            "chunk_id": "playbook_compromised_app__011",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.031054,
+            "text": "principals. Filter for **Category** by **Application Management**, and **Activity** by **Update Application – Certificates and secrets management**.\n\n- Check whether there are newly created or unexpected credentials assigned to the service principal.\n- Check for credentials on Service Principal using Microsoft Graph API.\n- Check both the application and associated service principal objects.\n- Check any custom role that you created or modified. Note the permissions marked below:\n\nIf you deployed app governance in Microsoft Defender for Cloud Apps, check the Azure portal for alerts relating to the application. For more information, see Get started with app threat detection and remediation.\n\nIf you deployed Identity Protection, check the \"Risk detections\" report and in the user or workload identity \"risk history.\""
+          },
+          {
+            "chunk_id": "playbook_compromised_app__010",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.030303,
+            "text": "**Suspicious Sign-ins and Leak Credentials detections**. For more information, see workload identity risk detentions.\n\n### Check the target resource\n\nWithin Service principal sign-ins, also check the **Resource** that the Service Principal was accessing during the authentication. It's important to get input from the application owner because they're familiar with which resources the Service Principal should be accessing.\n\n### Check for abnormal credential changes\n\nUse Audit logs to get information on credential changes on applications and service principals. Filter for **Category** by **Application Management**, and **Activity** by **Update Application – Certificates and secrets management**."
+          },
+          {
+            "chunk_id": "playbook_compromised_app__026",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.029387,
+            "text": "disabling an application is too great, then consider preparing and moving to the Recovery stage of this process.\n\n### Disable compromised application\n\nA typical containment strategy involves the disabling of sign-ins to the application identified, to give your incident response team or the affected business unit time to evaluate the impact of deletion or key rolling. If your investigation leads you to believe that administrator account credentials are also compromised, this type of activity should be coordinated with an eviction event to ensure that all routes to accessing the tenant are cut off simultaneously.\n\nYou can also use the following Microsoft Graph PowerShell code to disable the sign-in to the app:"
+          },
+          {
+            "chunk_id": "playbook_compromised_app__031",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.028175,
+            "text": "subscriptions.\n\nFor more information, see Interactively removing and rolling over the certificates and secrets of a Service Principal or Application.\n\nFor Microsoft Entra SecOps guidance on applications, see Microsoft Entra security operations guide for Applications.\n\nIn order of priority, this scenario would be:\n\n- Update Graph PowerShell cmdlets (Add/Remove ApplicationKey + ApplicationPassword) doc to include examples for credential roll-over.\n- Add custom cmdlets to Microsoft Graph PowerShell that simplifies this scenario.\n\n### Disable or delete malicious applications\n\nAn application can either be disabled or deleted. To disable the application, under **Enabled for users to sign in**, move the toggle to **No**."
+          }
+        ],
+        "checks": {
+          "has_citation_marker": true,
+          "cited_expected_doc": true,
+          "retrieval_hit": true
+        }
+      },
+      {
+        "id": "Q16",
+        "query_type": "out_of_corpus",
+        "in_corpus": false,
+        "question": "What is the CVE-2021-44228 Log4Shell vulnerability and how do I patch Apache Log4j?",
+        "expected_doc": null,
+        "expected_chunk_ids": [],
+        "expected_answer": "I cannot answer this based on the provided documents.",
+        "generated_answer": "I cannot answer this based on the provided documents.",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_compromised_app__001",
+            "doc_name": "playbook_compromised_app.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app",
+            "score": 0.028531,
+            "text": "It is part of the incident response guidance for the Security Operations (SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**.\n\n- **Prerequisites:** Covers the specific requirements you need to complete before starting the investigation. For example, logging that should be turned on, roles and permissions required, among others.\n- **Workflow:** Shows the logical flow that you should follow to perform this investigation.\n- **Investigation steps:** Includes a detailed step-by-step guidance for this specific investigation.\n- **Containment steps:** Contains steps on how to disable the compromised applications.\n- **Recovery steps:** Contains high-level steps on how to recover/mitigate from a malicious attack on compromised applications.\n- **References:** Contains other reading and reference materials.\n\n## Prerequisites"
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__001",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.016393,
+            "text": "may also involve social engineering techniques, such as posing as a trusted source.\n\nThere are many options for the attachment such as Microsoft Office documents, executables, PDFs, or archived files. Upon opening the attachment (and potentially clicking past protections), the adversary's payload exploits a vulnerability or directly executes on the user's system. The text of the spearphishing email usually tries to give a plausible reason why the file should be opened, and may explain how to bypass system protections in order to do so. The email may also contain instructions on how to decrypt an attachment, such as a zip file password, in order to evade email boundary defenses. Adversaries frequently manipulate file extensions and icons in order to make attached executables appear to be document files, or files exploiting one application appear to be a file for a different one."
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__016",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.016393,
+            "text": "| IndigoZebra sent spearphishing emails containing malicious password-protected RAR attachments.<sup>\\[131\\]</sup><sup>\\[132\\]</sup> | \n| S0528 | Javali | Javali has been delivered as malicious e-mail attachments.<sup>\\[46\\]</sup> | \n| S0648 | JSS Loader | JSS Loader has been delivered by phishing emails containing malicious Microsoft Excel attachments.<sup>\\[104\\]</sup> | \n| S9044 | Kali365 | Kali365 has delivered phishing emails with malicious PDF, Word, Excel, and PowerPoint attachments that direct victims to actor-controlled landing pages. <sup>\\[133\\]</sup> | \n| S0585 | Kerrdown | Kerrdown has been distributed through malicious e-mail attachments.<sup>\\[35\\]</sup> | \n| G0094 | Kimsuky | Kimsuky has used emails containing Word, Excel and/or HWP (Hangul Word Processor) documents in their spearphishing"
+          },
+          {
+            "chunk_id": "mitre_T1059_001_powershell__009",
+            "doc_name": "mitre_T1059_001_powershell.md",
+            "source_url": "https://attack.mitre.org/techniques/T1059/001/",
+            "score": 0.016129,
+            "text": "| \n| C0021 | C0021 | During C0021, the threat actors used obfuscated PowerShell to extract an encoded payload from within an .LNK file.<sup>\\[61\\]</sup><sup>\\[62\\]</sup> | \n| C0032 | C0032 | During the C0032 campaign, TEMP.Veles used PowerShell to perform timestomping.<sup>\\[63\\]</sup> | \n| S0674 | CharmPower | CharmPower can use PowerShell for payload execution and C2 communication.<sup>\\[64\\]</sup> | \n| G0114 | Chimera | Chimera has used PowerShell scripts to execute malicious payloads and the DSInternals PowerShell module to make use of Active Directory features.<sup>\\[65\\]</sup><sup>\\[66\\]</sup> | \n| S1149 | CHIMNEYSWEEP | CHIMNEYSWEEP can invoke the PowerShell command             `[Reflection.Assembly]::LoadFile(\\\"%s\\\")\\n$i=\\\"\\\"\\n$r=[%s]::%s(\\\"%s\\\",[ref] $i)\\necho $r,$i\\n` to execute secondary payloads.<sup>\\[67\\]</sup> | \n| G1021 | Cinnamon Tempest | Cinnamon Tempest has used"
+          },
+          {
+            "chunk_id": "mitre_T1078_valid_accounts__015",
+            "doc_name": "mitre_T1078_valid_accounts.md",
+            "source_url": "https://attack.mitre.org/techniques/T1078/",
+            "score": 0.016129,
+            "text": "APT29 used different compromised credentials for remote access and to move laterally.<sup>\\[88\\]</sup><sup>\\[89\\]</sup><sup>\\[90\\]</sup> | \n| G1033 | Star Blizzard | Star Blizzard has used stolen credentials to sign into victim email accounts.<sup>\\[91\\]</sup><sup>\\[92\\]</sup> | \n| G0039 | Suckfly | Suckfly used legitimate account credentials that they dumped to navigate the internal victim network as though they were the legitimate account owner.<sup>\\[93\\]</sup> | \n| G1056 | TeamPCP | TeamPCP has compromised credentials associated with open source security scanning tools and used them to push malicious code to all the resources the tools had access to.<sup>\\[94\\]</sup> | \n| G1058 | The Gentlemen | The Gentlemen has leveraged compromised user credentials to gain access to victim hosts.<sup>\\[95\\]</sup><sup>\\[96\\]</sup><sup>\\[97\\]</sup> | \n| G0027 | Threat Group-3390 | Threat Group-3390"
+          }
+        ],
+        "checks": {
+          "abstained_correctly": true
+        }
+      },
+      {
+        "id": "Q17",
+        "query_type": "out_of_corpus",
+        "in_corpus": false,
+        "question": "How should a SOC analyst parse Linux /var/log/auth.log to investigate an SSH brute force attack?",
+        "expected_doc": null,
+        "expected_chunk_ids": [],
+        "expected_answer": "I cannot answer this based on the provided documents.",
+        "generated_answer": "I cannot answer this based on the provided documents.",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "mitre_T1110_brute_force__002",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.032018,
+            "text": "access policies, they may change their infrastructure until they match the victim’s location and therefore bypass those policies.<sup>\\[3\\]</sup>\n\n| ID | Name | Description | \n|---|---|---|\n| C0025 | 2016 Ukraine Electric Power Attack | During the 2016 Ukraine Electric Power Attack, Sandworm Team used a script to attempt RPC authentication against a number of hosts.<sup>\\[2\\]</sup> | \n| G1030 | Agrius | Agrius engaged in various brute forcing activities via SMB in victim environments.<sup>\\[4\\]</sup> | \n| C0064 | AI-Assisted Breach of Mexico's Government Infrastructure | During the AI-Assisted Breach of Mexico's Government Infrastructure, the adversary tasked Claude Code with attempting to brute force SSH connections to systems. <sup>\\[5\\]</sup> | \n| G0007 | APT28 | APT28 can perform brute force attacks to obtain credentials.<sup>\\[6\\]</sup><sup>\\[1\\]</sup><sup>\\[7\\]</sup> | \n| G0082 |"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__005",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.031746,
+            "text": "has used brute force attacks to compromise valid credentials.<sup>\\[20\\]</sup> | \n| S0599 | Kinsing | Kinsing has attempted to brute force hosts over SSH.<sup>\\[21\\]</sup> | \n| G0049 | OilRig | OilRig has used brute force techniques to obtain credentials.<sup>\\[22\\]</sup><sup>\\[23\\]</sup> | \n| C0022 | Operation Dream Job | During Operation Dream Job, Lazarus Group performed brute force attacks against administrator accounts.<sup>\\[24\\]</sup> | \n| S0378 | PoshC2 | PoshC2 has modules for brute forcing local administrator and AD user accounts.<sup>\\[25\\]</sup> | \n| S0583 | Pysa | Pysa has used brute force attempts against a central management console, as well as some Active Directory accounts.<sup>\\[26\\]</sup> | \n| S0650 | QakBot | QakBot can conduct brute force attacks to capture credentials.<sup>\\[27\\]</sup><sup>\\[28\\]</sup><sup>\\[29\\]</sup> | \n| G1057 | ShinyHunters | ShinyHunters has"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__009",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.030835,
+            "text": "| Proactively reset accounts that are known to be part of breached credentials either immediately, or after detecting bruteforce attempts. |\n\n| ID | Name | Analytic ID | Analytic Description | \n|---|---|---|---|\n| DET0463 | Brute Force Authentication Failures with Multi-Platform Log Correlation | AN1275 | High volume of failed logon attempts followed by a successful one from a suspicious user, host, or timeframe | \n|  |  | AN1276 | Multiple authentication failures for valid or invalid users followed by success from same IP/user | \n|  |  | AN1277 | Password spraying or brute force attempts across user pool within short time intervals | \n|  |  | AN1278 | Multiple failed authentications in unified logs (e.g., loginwindow or sshd) | \n|  |  | AN1279 | Excessive login attempts followed by success from SaaS apps like O365, Dropbox, etc. |"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__006",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.030536,
+            "text": "conduct brute force attacks to capture credentials.<sup>\\[27\\]</sup><sup>\\[28\\]</sup><sup>\\[29\\]</sup> | \n| G1057 | ShinyHunters | ShinyHunters has performed brute force attacks against edge devices, such as VPNs or firewall solutions.<sup>\\[30\\]</sup> | \n| G1053 | Storm-0501 | Storm-0501 has leveraged brute force attacks to obtain credentials.<sup>\\[31\\]</sup> | \n| G0010 | Turla | Turla may attempt to connect to systems within a victim's network using `net use` commands and a predefined list or collection of passwords.<sup>\\[32\\]</sup> | \n| G1055 | VOID MANTICORE | VOID MANTICORE has conducted brute-force attempts against organizational VPN infrastructure.<sup>\\[33\\]</sup> |"
+          },
+          {
+            "chunk_id": "mitre_T1110_brute_force__001",
+            "doc_name": "mitre_T1110_brute_force.md",
+            "source_url": "https://attack.mitre.org/techniques/T1110/",
+            "score": 0.030077,
+            "text": "with a service that will check the validity of those credentials or offline against previously acquired credential data, such as password hashes.\n\nBrute forcing credentials may take place at various points during a breach. For example, adversaries may attempt to brute force access to Valid Accounts within a victim environment leveraging knowledge gathered from other post-compromise behaviors such as OS Credential Dumping, Account Discovery, or Password Policy Discovery. Adversaries may also combine brute forcing activity with behaviors such as External Remote Services as part of Initial Access.\n\nIf an adversary guesses the correct password but fails to log in to a compromised account due to location-based conditional access policies, they may change their infrastructure until they match the victim’s location and therefore bypass those policies.<sup>\\[3\\]</sup>"
+          }
+        ],
+        "checks": {
+          "abstained_correctly": true
+        }
+      },
+      {
+        "id": "Q18",
+        "query_type": "out_of_corpus",
+        "in_corpus": false,
+        "question": "According to OWASP guidelines, how do parameterized queries prevent SQL Injection attacks?",
+        "expected_doc": null,
+        "expected_chunk_ids": [],
+        "expected_answer": "I cannot answer this based on the provided documents.",
+        "generated_answer": "I cannot answer this question based on the provided documents.",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_app_consent__039",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.025992,
+            "text": "data.\n\nTo help prevent consent attacks from affecting Microsoft Entra ID and Office 365, see the following recommendations:\n\n### Set policies\n\n- This setting has user implications and might not be applicable for an environment. If you're going to allow any consents, ensure the administrators approve the requests.\n- Allow consents for applications from verified publishers only and specific types of permissions classified as low impact. Note The above recommendations are suggested based on the most ideal, secure configurations. However, as security is a fine balance between functionalities and operations, the most secure configurations might cause more overhead to administrators. It's a decision best made after consulting with your administrators. **Configure risk-based step-up consent - Enabled by default if user consent to grants is enabled**\n- Risk-based step-up consent helps reduce"
+          },
+          {
+            "chunk_id": "playbook_app_consent__035",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.016393,
+            "text": "the possible attack, you **won't** be able to investigate because auditing data isn't available.\n\n## How to prevent attacks and mitigate risks?\n\n- Regularly audit applications and granted permissions in your organization to ensure no unwarranted or suspicious applications are granted access to data.\n- Review, detect, and remediate illicit consent grants in Office 365. for more best practices and safeguards against suspicious applications requesting OAuth consent.\n\nIf your organization has the appropriate license:"
+          },
+          {
+            "chunk_id": "playbook_token_theft__017",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.016393,
+            "text": "> ago(queryfrequency)\n  | where Category =~ \"UserManagement\"\n  | where ActivityDisplayName in (security_info_actions)\n  | extend Initiator = tostring(InitiatedBy.user.userPrincipalName)\n  | extend IP = tostring(InitiatedBy.user.ipAddress)\n  | extend Target = \ntolower(tostring(TargetResources[0].userPrincipalName))\n  | where Target in (VIPUsers)\n```\n### Questionable identities and anomalies\n\nUse Log Analytics or Sentinel (log sourced in Microsoft Entra ID) to discover questionable identities and anomalies."
+          },
+          {
+            "chunk_id": "playbook_password_spray__018",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.016129,
+            "text": "system:\n\n- Log analytics- prebuilt queries\n- Microsoft Sentinel- prebuilt queries\n- Splunk – prebuilt queries\n- Firewall logs\n- UAL if > 30 days\n\n### Understanding Microsoft Entra ID and MFA reporting\n\nIt's important that you understand the logs that you're seeing to be able to determine compromise. Here are quick guides to understanding Microsoft Entra sign-ins and MFA reporting:\n\n### Incident triggers\n\nAn incident trigger is an event or a series of events that causes predefined alert to trigger. An example is the number of bad password attempts above your predefined threshold. Here are further examples of triggers that can be alerted in password spray attacks and where these alerts are surfaced. Incident triggers include:\n\n- Users\n- IP\n- User agent strings\n- Date/time\n- Anomalies\n- Bad password attempts"
+          },
+          {
+            "chunk_id": "playbook_app_consent__028",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.016129,
+            "text": "Security Copilot.\n\n## Details of consent grant attack\n\n### Attack techniques\n\nWhile each attack tends to vary, the core attack techniques are:\n\n- An attacker registers an app with an OAuth 2.0 provider, such as Microsoft Entra ID.\n- Applications are configured in a way that make them seem legitimate. For example, attackers might use the name of a popular product available in the same ecosystem.\n- The attacker gets a link directly from users, which might be done through conventional email-based phishing, by compromising a nonmalicious website, or through other techniques.\n- The user selects the link and is shown an authentic consent prompt asking them to grant the malicious app permissions to data.\n- If a user selects 'Accept', they grant the app permissions to access sensitive data.\n- The app gets an authorization code, which it redeems for an access token, and potentially a refresh"
+          }
+        ],
+        "checks": {
+          "abstained_correctly": true
+        }
+      },
+      {
+        "id": "Q19",
+        "query_type": "out_of_corpus",
+        "in_corpus": false,
+        "question": "How did the WannaCry ransomware exploit SMBv1 EternalBlue and how did its kill switch domain work?",
+        "expected_doc": null,
+        "expected_chunk_ids": [],
+        "expected_answer": "I cannot answer this based on the provided documents.",
+        "generated_answer": "I cannot answer this question based on the provided documents.",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_app_consent__044",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.016393,
+            "text": "app.\n- Make sure you recognize the app name and domain URL before consenting to an application.\n\n#### Promote and allow access to apps you trust\n\n- Promote the use of applications that are publisher verified. Publisher verification helps admins and end users understand the authenticity of application developers. Over 660 applications by 390 publishers are verified thus far.\n- Configure application consent policies by allowing users to only consent to specific applications you trust, such as applications developed by your organization or from verified publishers.\n- Educate your organization on how our permissions and consent framework works.\n- Understand the data and permissions an application is asking for and understand how permissions and consent work within our platform.\n- Ensure administrators know how to manage and evaluate consent requests."
+          },
+          {
+            "chunk_id": "mitre_T1059_001_powershell__045",
+            "doc_name": "mitre_T1059_001_powershell.md",
+            "source_url": "https://attack.mitre.org/techniques/T1059/001/",
+            "score": 0.016393,
+            "text": "| \n| S9034 | Tsundere Botnet | Tsundere Botnet has been distributed via a PowerShell script.<sup>\\[337\\]</sup><sup>\\[338\\]</sup> | \n| G0010 | Turla | Turla has used PowerShell to execute commands/scripts, in some cases via a custom executable or code from Empire's PSInject.<sup>\\[339\\]</sup><sup>\\[253\\]</sup><sup>\\[340\\]</sup> Turla has also used PowerShell scripts to load and execute malware in memory. | \n| G1048 | UNC3886 | UNC3886 has used a PowerShell script to search memory dumps for credentials.<sup>\\[341\\]</sup> | \n| S0386 | Ursnif | Ursnif droppers have used PowerShell in download cradles to download and execute the malware's full executable payload.<sup>\\[342\\]</sup> | \n| S0476 | Valak | Valak has used PowerShell to download additional modules.<sup>\\[343\\]</sup> | \n| S9050 | Vidar | Vidar has used PowerShell commands to modify Windows Defender’s list of excluded file"
+          },
+          {
+            "chunk_id": "playbook_password_spray__001",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.016129,
+            "text": "(SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**.\n\nThis article contains the following sections:\n\n- **Prerequisites:** Covers the specific requirements you need to complete before starting the investigation. For example, logging that should be turned on, roles and permissions required, among others.\n- **Workflow:** Shows the logical flow that you should follow to perform this investigation.\n- **Checklist:** Contains a list of tasks for each of the steps in the flow chart. This checklist can be helpful in highly regulated environments to verify what you did or simply as a quality gate for yourself.\n- **Investigation steps:** Includes a detailed step-by-step guidance for this specific investigation.\n- **Recovery:** Contains high-level steps on how to recover/mitigate from a password spray attack.\n- **References:** Contains more reading and reference materials."
+          },
+          {
+            "chunk_id": "mitre_T1566_001_phishing__024",
+            "doc_name": "mitre_T1566_001_phishing.md",
+            "source_url": "https://attack.mitre.org/techniques/T1566/001/",
+            "score": 0.016129,
+            "text": "compromised and/or spoofed email accounts.<sup>\\[201\\]</sup><sup>\\[202\\]</sup><sup>\\[203\\]</sup><sup>\\[204\\]</sup> | \n| C0060 | Operation AkaiRyū | During Operation AkaiRyū, MirrorFace distributed crafted spearphishing emails containing malicious attachments.<sup>\\[205\\]</sup><sup>\\[206\\]</sup> | \n| C0022 | Operation Dream Job | During Operation Dream Job, Lazarus Group sent emails with malicious attachments to gain unauthorized access to targets' computers.<sup>\\[207\\]</sup><sup>\\[208\\]</sup> | \n| C0016 | Operation Dust Storm | During Operation Dust Storm, the threat actors sent spearphishing emails that contained a malicious Microsoft Word document.<sup>\\[209\\]</sup> | \n| C0005 | Operation Spalax | During Operation Spalax, the threat actors sent phishing emails that included a PDF document that in some cases led to the download and execution of malware.<sup>\\[210\\]</sup> | \n| S1017 |"
+          },
+          {
+            "chunk_id": "playbook_app_consent__019",
+            "doc_name": "playbook_app_consent.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent",
+            "score": 0.015873,
+            "text": "and other incident response playbook workflows as a Visio file.\n\n## Checklist\n\nUse this checklist to perform application consent grant validation.\n\n- **Indicators of compromise (IoC)**\nCheck the following indicators of compromise (IoC): \n  - When did you notice the incident?\n  - Date range of the incident (how far left is the goal post?)\n  - Number of compromised accounts\n  - Names of compromised accounts\n  - Roles of the compromised accounts\n  - Are the compromised accounts highly privileged, a standard user, or a combination\n- **Roles**\nYou must be assigned with these roles: \n  - Local Administrator role on the computer from which you run the script\n- **PowerShell configuration**\nConfigure your PowerShell environment with these steps: \n  1. Install the Microsoft.Graph PowerShell module.\n  2. Run the Windows PowerShell app with elevated privileges. (Run as administrator).\n  3."
+          }
+        ],
+        "checks": {
+          "abstained_correctly": true
+        }
+      },
+      {
+        "id": "Q20",
+        "query_type": "out_of_corpus",
+        "in_corpus": false,
+        "question": "What is the rule header syntax for writing a custom alert rule in Snort or Suricata IDS?",
+        "expected_doc": null,
+        "expected_chunk_ids": [],
+        "expected_answer": "I cannot answer this based on the provided documents.",
+        "generated_answer": "I cannot answer this based on the provided documents.",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "playbook_password_spray__037",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.028992,
+            "text": "or passwords associated with your organization:\n\nFor more information, see how to defend against password spray attacks.\n\n### Tagging IP address\n\nTag the IP addresses in Defender for Cloud Apps to receive alerts related to future use:\n\n*Tagging IP addresses*\n\nIn Defender for Cloud Apps, \"tag\" IP address for the IP scope and set up an alert for this IP range for future reference and accelerated response.\n\n*Setting alerts for a specific IP address*\n\n### Configure alerts\n\nDepending on your organization needs, you can configure alerts.\n\nSet up alerting in your SIEM tool and look at improving logging gaps. Integrate ADFS, Microsoft Entra ID, Office 365 and Defender for Cloud Apps logging.\n\nConfigure the threshold and alerts in ADFS Health Connect and Risky IP portal.\n\nSee how to configure alerts in the Identity Protection portal."
+          },
+          {
+            "chunk_id": "playbook_password_spray__020",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.028612,
+            "text": "411 errors (To be able to view this information, the advanced logging should be turned on.)\n\n### Risky IP in Microsoft Entra Health Connect portal\n\nRisky IP alerts occur when the customized threshold has been reached for bad passwords in an hour and bad password count in a day and extranet lockouts.\n\nThe details of failed attempts are available in the tabs **IP address** and **extranet lockouts**.\n\n### Detect password spray in Azure Identity Protection\n\nAzure Identity Protection is a Microsoft Entra ID P2 feature that has a password-spray detection risk alert and search feature that provides more information or automatic remediation.\n\n### Low and slow attack indicators\n\nLow and slow attack indicators are when thresholds for account lockout or bad passwords aren't being hit. You can detect these indicators through:"
+          },
+          {
+            "chunk_id": "playbook_password_spray__019",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.016393,
+            "text": "and where these alerts are surfaced. Incident triggers include:\n\n- Users\n- IP\n- User agent strings\n- Date/time\n- Anomalies\n- Bad password attempts\n\nUnusual spikes in activity are key indicators through Microsoft Entra Health Connect (assuming this component is installed). Other indicators are:\n\n- Alerting through SIEM shows a spike when you collate the logs.\n- Larger than normal log size for ADFS failed sign-ins, which can be an alert in SIEM tool).\n- Increased amounts of 342/411 event IDs – username or password is incorrect. Or 516 for extranet lockout.\n- Hit failed authentication request threshold – Risky IP in Microsoft Entra ID or SIEM tool alert/both 342 and 411 errors (To be able to view this information, the advanced logging should be turned on.)\n\n### Risky IP in Microsoft Entra Health Connect portal"
+          },
+          {
+            "chunk_id": "playbook_password_spray__008",
+            "doc_name": "playbook_password_spray.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray",
+            "score": 0.016393,
+            "text": "To set up SIEM tool alerts, go through the tutorial on out of the box alerting.\n\n### SIEM integration into Microsoft Defender for Cloud Apps\n\nConnect the Security Information and Event Management (SIEM) tool to Microsoft Defender for Cloud Apps, which currently supports Micro Focus ArcSight and generic common event format (CEF).\n\nFor more information, see Generic SIEM Integration.\n\n### SIEM integration with Graph API\n\nYou can connect SIEM with the Microsoft Graph Security API by using any of the following options:"
+          },
+          {
+            "chunk_id": "playbook_token_theft__010",
+            "doc_name": "playbook_token_theft.md",
+            "source_url": "https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft",
+            "score": 0.016129,
+            "text": "Alert service setting.\n- **Suspicious URLs** – a user might have clicked a phishing email link. The suspect email could be an adversary-in-the-middle (AiTM) phishing kit and the start of an attack.\n- **Other suspicious behaviors** - Defender for Office 365 advanced hunter alert evidence and alert tables show actions that indicate token theft. Review the logs to determine:\n  - Mass file download by a user\n  - Unusual file download by a user\n  - Addition of multifactor authentication, or passwordless credential to an account\n  - Mailbox forwarding rules added or edited\n\n### Starting the investigation\n\n**Before you begin**: Complete and enable the prerequisites. In addition, this playbook assumes Microsoft customers and investigation teams might not have Microsoft 365 E5 or Microsoft Entra ID P2 license suite available or configured. Therefore, note the provided automation guidance."
+          }
+        ],
+        "checks": {
+          "abstained_correctly": true
+        }
+      }
+    ]
+  }
+}

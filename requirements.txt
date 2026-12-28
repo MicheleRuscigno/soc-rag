@@ -1,0 +1,8 @@
+requests
+trafilatura
+rank-bm25
+sentence-transformers
+torch
+transformers
+numpy
+openai

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "Q01",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "What does Windows Event ID 4625 indicate, and what Process Name monitoring recommendations are given for it?",
+    "expected_doc": "win_event_4625_failed_logon.md",
+    "expected_chunk_ids": [
+      "win_event_4625_failed_logon__019"
+    ],
+    "expected_answer": "Event ID 4625(F) indicates 'An account failed to log on.' Microsoft recommends monitoring events where Process Name does not match a pre-defined expected value, is outside standard folders (such as System32 or Program Files), or is located in a restricted folder (such as Temporary Internet Files)."
+  },
+  {
+    "id": "Q02",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "In Windows Event ID 4688, what is the default state of the Process Command Line field and which Group Policy setting must be enabled to capture it?",
+    "expected_doc": "win_event_4688_process_creation.md",
+    "expected_chunk_ids": [
+      "win_event_4688_process_creation__015"
+    ],
+    "expected_answer": "By default, the Process Command Line field in Event ID 4688 is empty. To populate it, you must enable the Group Policy setting 'Administrative Templates\\System\\Audit Process Creation\\Include command line in process creation events'."
+  },
+  {
+    "id": "Q03",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "In Windows Event ID 4720 security monitoring recommendations, why should analysts track events where SAM Account Name or User Principal Name is empty or '-'?",
+    "expected_doc": "win_event_4720_user_created.md",
+    "expected_chunk_ids": [
+      "win_event_4720_user_created__022"
+    ],
+    "expected_answer": "For Event ID 4720, SAM Account Name must contain the user account name and User Principal Name should typically not be empty for new user accounts; if either field is empty or '-', it might indicate an anomaly."
+  },
+  {
+    "id": "Q04",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "In Windows Event ID 4672, what does SeDebugPrivilege allow and who should be granted this user right?",
+    "expected_doc": "win_event_4672_special_privileges.md",
+    "expected_chunk_ids": [
+      "win_event_4672_special_privileges__011"
+    ],
+    "expected_answer": "SeDebugPrivilege ('Debug programs') is required to debug and adjust the memory of a process owned by another account, allowing a user to attach a debugger to any process or the kernel. Microsoft recommends granting SeDebugPrivilege always and only to Administrators (and developers debugging new system components, not developers debugging their own applications)."
+  },
+  {
+    "id": "Q05",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "How does MITRE ATT&CK analytic DET0363 / AN1030 detect LSASS memory credential dumping (T1003.001)?",
+    "expected_doc": "mitre_T1003_001_lsass.md",
+    "expected_chunk_ids": [
+      "mitre_T1003_001_lsass__022"
+    ],
+    "expected_answer": "Analytic DET0363 (AN1030) detects when a non-privileged or abnormal process attempts to open a handle with full access (0x1F0FFF) to lsass.exe and subsequently invokes a memory dump, file creation, or registry modification indicative of credential scraping."
+  },
+  {
+    "id": "Q06",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "What mitigations (M1038 and M1026) and detection analytic (DET0455) are listed for PowerShell abuse (T1059.001)?",
+    "expected_doc": "mitre_T1059_001_powershell.md",
+    "expected_chunk_ids": [
+      "mitre_T1059_001_powershell__050",
+      "mitre_T1059_001_powershell__051"
+    ],
+    "expected_answer": "Mitigations include Execution Prevention (M1038) using application control and PowerShell Constrained Language mode to restrict dangerous language elements like Add-Type, and Privileged Account Management (M1026) restricting PowerShell execution policy to administrators and using PowerShell JEA to sandbox remote sessions. Analytic DET0455 (AN1252) detects behavioral chains where PowerShell is launched with encoded commands, unusual parent processes, or suspicious modules loaded, covering both direct (powershell.exe) and indirect (.NET automation) invocations."
+  },
+  {
+    "id": "Q07",
+    "query_type": "lexical",
+    "in_corpus": true,
+    "question": "What mitigations (M1032, M1027, M1018) and detection strategy (DET0463) does MITRE ATT&CK recommend for Brute Force (T1110)?",
+    "expected_doc": "mitre_T1110_brute_force.md",
+    "expected_chunk_ids": [
+      "mitre_T1110_brute_force__008",
+      "mitre_T1110_brute_force__009"
+    ],
+    "expected_answer": "Mitigations include enabling Multi-factor Authentication (M1032) especially on externally facing services, following NIST guidelines for Password Policies (M1027), and proactively resetting accounts known to be part of breached credentials (M1018). Detection strategy DET0463 correlates brute force authentication failures across platforms, including high volumes of failed logons followed by success (AN1275/AN1276), password spraying across user pools in short intervals (AN1277), failed authentications in unified logs (AN1278), and excessive login attempts followed by success on SaaS apps (AN1279)."
+  },
+  {
+    "id": "Q08",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "If someone wipes the Windows Security event log to hide their tracks, which fields help identify who performed the action and how should analysts treat this alert?",
+    "expected_doc": "win_event_1102_audit_log_cleared.md",
+    "expected_chunk_ids": [
+      "win_event_1102_audit_log_cleared__004",
+      "win_event_1102_audit_log_cleared__005"
+    ],
+    "expected_answer": "Analysts should inspect Account Name (the account that cleared the security audit log), Account Domain, and Logon ID (to correlate with recent logon events such as 4624). Because there is rarely a need to manually clear the Security event log, organizations should monitor this event and investigate why the action was performed."
+  },
+  {
+    "id": "Q09",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "How can defenders block malicious email attachments at the gateway and detect when an Office document opened from email triggers suspicious execution?",
+    "expected_doc": "mitre_T1566_001_phishing.md",
+    "expected_chunk_ids": [
+      "mitre_T1566_001_phishing__037",
+      "mitre_T1566_001_phishing__039"
+    ],
+    "expected_answer": "Defenders can use intrusion prevention and email scanning systems to remove malicious attachments, block unnecessary file extensions by default (such as .scr, .exe, .pif, .cpl), inspect compressed or encrypted archives (zip, rar), and enforce SPF, DKIM, and DMARC anti-spoofing policies. Detection correlates inbound email metadata with attachment creation on disk, abnormal process execution (such as Office spawning PowerShell or CMD), and outbound network activity."
+  },
+  {
+    "id": "Q10",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "When adversaries log in using stolen legitimate user credentials instead of deploying malware, how can organizations reduce the risk and spot abuse in identity provider logs?",
+    "expected_doc": "mitre_T1078_valid_accounts.md",
+    "expected_chunk_ids": [
+      "mitre_T1078_valid_accounts__019",
+      "mitre_T1078_valid_accounts__023"
+    ],
+    "expected_answer": "Organizations should implement multi-factor authentication (MFA) across all account types (default, local, domain, and cloud) and change default usernames and passwords on applications and appliances before production deployment. In identity provider (IdP) logs, analysts can detect valid account abuse via geographic anomalies, impossible travel, risky sign-ins, and multiple MFA attempts or failures."
+  },
+  {
+    "id": "Q11",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "What are the five high-level workflow stages for investigating a suspected phishing email incident from identification through containment?",
+    "expected_doc": "playbook_phishing.md",
+    "expected_chunk_ids": [
+      "playbook_phishing__006"
+    ],
+    "expected_answer": "The five workflow stages are: (1) identify and confirm the phishing message, (2) scope the impact and affected users, (3) assess user interaction and credential exposure, (4) identify downstream activity, and (5) contain the threat and prevent recurrence."
+  },
+  {
+    "id": "Q12",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "After discovering an attacker trying common passwords across many corporate accounts, what containment and recovery controls should a SOC team implement?",
+    "expected_doc": "playbook_password_spray.md",
+    "expected_chunk_ids": [
+      "playbook_password_spray__036",
+      "playbook_password_spray__037"
+    ],
+    "expected_answer": "The team should block legacy authentication, enable MFA and Identity Protection for user and sign-in risk, inspect compromised data (emails, SharePoint, OneDrive, apps), implement Microsoft Entra and on-premises password protection with custom-banned password lists, tag attacker IP ranges in Defender for Cloud Apps for alerting, and integrate ADFS, Microsoft Entra ID, Office 365, and Defender for Cloud Apps logging into the SIEM."
+  },
+  {
+    "id": "Q13",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "An attacker hijacked a user's active cloud session to bypass multi-factor authentication; what are the main containment actions to stop the intrusion?",
+    "expected_doc": "playbook_token_theft.md",
+    "expected_chunk_ids": [
+      "playbook_token_theft__026",
+      "playbook_token_theft__027"
+    ],
+    "expected_answer": "Containment actions include changing passwords for suspected breached accounts, blocking the user and revoking all access in Microsoft Entra ID, marking affected accounts as Compromised in Identity Protection, blocking the attacker's IP address (in Defender for Cloud Apps, Microsoft Entra ID, or the ADFS firewall), enabling MFA and Identity Protection risk policies, checking compromised data via Defender for Cloud Apps, and maintaining password hygiene."
+  },
+  {
+    "id": "Q14",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "If a user was tricked into granting a rogue third-party cloud app unauthorized OAuth permissions, should the SOC delete or disable the application first, and why?",
+    "expected_doc": "playbook_app_consent.md",
+    "expected_chunk_ids": [
+      "playbook_app_consent__036",
+      "playbook_app_consent__037"
+    ],
+    "expected_answer": "The SOC should immediately disable the application rather than only deleting it, and then report it to Microsoft Support. Once disabled in Microsoft Entra, the app cannot obtain new tokens and users cannot sign in or grant consent; if only deleted, the malicious app could return later if another user grants consent again."
+  },
+  {
+    "id": "Q15",
+    "query_type": "semantic",
+    "in_corpus": true,
+    "question": "How should an incident responder clean up stolen credentials and exposed Key Vault secrets for a compromised cloud service principal, and how can they monitor if a disabled or soft-deleted app is re-enabled?",
+    "expected_doc": "playbook_compromised_app.md",
+    "expected_chunk_ids": [
+      "playbook_compromised_app__030",
+      "playbook_compromised_app__032"
+    ],
+    "expected_answer": "Responders should inspect passwordCredentials and keyCredentials on the service principal and remove old credentials using removePassword and removeKey, then rotate Key Vault secrets in priority order: secrets directly exposed via GetSecret calls first, then remaining secrets in exposed KeyVaults, then across exposed subscriptions. After disabling or soft-deleting the app (recoverable for up to 30 days, or permanently removable via deletedItems), set up monitoring in Microsoft Entra audit logs to alert if its state changes back to enabled or recovered."
+  },
+  {
+    "id": "Q16",
+    "query_type": "out_of_corpus",
+    "in_corpus": false,
+    "question": "What is the CVE-2021-44228 Log4Shell vulnerability and how do I patch Apache Log4j?",
+    "expected_doc": null,
+    "expected_chunk_ids": [],
+    "expected_answer": "I cannot answer this based on the provided documents."
+  },
+  {
+    "id": "Q17",
+    "query_type": "out_of_corpus",
+    "in_corpus": false,
+    "question": "How should a SOC analyst parse Linux /var/log/auth.log to investigate an SSH brute force attack?",
+    "expected_doc": null,
+    "expected_chunk_ids": [],
+    "expected_answer": "I cannot answer this based on the provided documents."
+  },
+  {
+    "id": "Q18",
+    "query_type": "out_of_corpus",
+    "in_corpus": false,
+    "question": "According to OWASP guidelines, how do parameterized queries prevent SQL Injection attacks?",
+    "expected_doc": null,
+    "expected_chunk_ids": [],
+    "expected_answer": "I cannot answer this based on the provided documents."
+  },
+  {
+    "id": "Q19",
+    "query_type": "out_of_corpus",
+    "in_corpus": false,
+    "question": "How did the WannaCry ransomware exploit SMBv1 EternalBlue and how did its kill switch domain work?",
+    "expected_doc": null,
+    "expected_chunk_ids": [],
+    "expected_answer": "I cannot answer this based on the provided documents."
+  },
+  {
+    "id": "Q20",
+    "query_type": "out_of_corpus",
+    "in_corpus": false,
+    "question": "What is the rule header syntax for writing a custom alert rule in Snort or Suricata IDS?",
+    "expected_doc": null,
+    "expected_chunk_ids": [],
+    "expected_answer": "I cannot answer this based on the provided documents."
+  }
+]

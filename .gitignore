@@ -1,0 +1,26 @@
+# Ambiente virtuale Python
+.venv/
+venv/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# File temporanei, log e variabili d'ambiente
+*.tmp
+*.bak
+*.log
+.env
+
+# File di sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+docs/studio_orale/
+docs/presentazione_soc_rag.html
+docs/relazione_soc_rag.html
+
