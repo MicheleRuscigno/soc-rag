@@ -12,7 +12,7 @@ Quando in un'azienda scatta un allarme di sicurezza informatica, l'analista di t
 
 ## Panoramica del progetto
 
-**SOC-RAG** è un progetto universitario (Progetto A8 + estensione Ricerca Ibrida) che implementa da zero — senza framework RAG ad alto livello come LangChain o LlamaIndex — una pipeline completa di **Retrieval-Augmented Generation (RAG)** in Python puro.
+**SOC-RAG** è un progetto universitario che implementa da zero — senza framework RAG ad alto livello come LangChain o LlamaIndex — una pipeline completa di **Retrieval-Augmented Generation (RAG)** in Python puro.
 
 Il sistema indicizza **15 documenti ufficiali di cybersecurity** (**423 chunk** totali) suddivisi in tre categorie complementari:
 - **5 tecniche MITRE ATT&CK:** `T1059.001` (PowerShell), `T1110` (Brute Force), `T1003.001` (LSASS Memory), `T1566.001` (Spearphishing Attachment), `T1078` (Valid Accounts).
